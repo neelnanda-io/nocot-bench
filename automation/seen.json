@@ -1,5 +1,5 @@
 {
- "last_scan_utc": "2026-11-23T09:09:20+00:00",
+ "last_scan_utc": "2026-11-30T09:08:34+00:00",
  "seen": {
   "anthropic/claude-fable-5.2": "2026-11-09",
   "baidu/ernie-light-dt-1.0-intl": "2026-11-10",
@@ -12,6 +12,7 @@
   "google/gemini-omni-1.1-flash": "2026-11-04",
   "google/gemini-omni-1.2-flash": "2026-11-05",
   "inclusionai/ling-3.1-flash": "2026-10-02",
+  "inclusionai/lingsante-3.1-air-vl": "2026-11-26",
   "liquid/lfm-2.5-24b-a2b": "2026-10-13",
   "liquid/lfm-3-1.7b": "2026-11-06",
   "meta/muse-ember": "2026-11-09",
@@ -43,6 +44,9 @@
   "thinkingmachines/inkling-2-small": "2026-11-09",
   "unbiased/pareto-26.10": "2026-10-15",
   "unbiased/pareto-26.9": "2026-10-13",
+  "upstage/solar-mini-4-5": "2026-11-24",
+  "upstage/solar-pro-4-contributor": "2026-11-24",
+  "xiaomi/mimo-v2.6-flash-mopd": "2026-11-23",
   "z-ai/glm-5.3-flashx-legal": "2026-11-02",
   "z-ai/glm-5.3-prime": "2026-09-23"
  }

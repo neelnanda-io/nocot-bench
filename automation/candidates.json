@@ -1,16 +1,140 @@
 {
- "scanned_utc": "2026-11-23T09:09:20+00:00",
- "window_start_utc": "2026-11-07T09:09:28+00:00",
- "openrouter_balance_usd": 821.43,
- "n_catalogue": 442,
+ "scanned_utc": "2026-11-30T09:08:34+00:00",
+ "window_start_utc": "2026-11-21T09:09:20+00:00",
+ "openrouter_balance_usd": 261.93,
+ "n_catalogue": 436,
  "skipped": {
-  "known": 178,
-  "seen": 25,
-  "old": 123,
+  "known": 174,
+  "seen": 40,
+  "old": 119,
   "variant": 99,
   "not_text": 0
  },
  "candidates": [
+  {
+   "model_id": "inclusionai/lingsante-3.1-air-vl",
+   "name": "inclusionAI: LingSante 3.1 Air VL",
+   "lab": "inclusionai",
+   "created": "2026-11-26",
+   "context_length": 131072,
+   "in_per_m": 0.06,
+   "out_per_m": 0.18,
+   "est_buy_usd": 0.35,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": null,
+   "pin_reason": "no endpoint that is not 4-bit or on the avoid list",
+   "endpoints": [
+    {
+     "provider": "DeepInfra",
+     "tag": "deepinfra/fp4",
+     "quantization": "fp4",
+     "in_per_m": 0.06,
+     "out_per_m": 0.18,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "LingSante 3.1 Air VL is inclusionAI's medical vision-language model, a 124B total / 5.5B active MoE. It takes text and up to 16 images (scans, skin and meal photos, lab...",
+   "priority": "low",
+   "why": "Single-purpose medical vision-language model (scans, skin/meal photos); its only endpoint is 4-bit (fp4), so there is no usable non-4-bit pin.",
+   "first_seen": "2026-11-30",
+   "new": true
+  },
+  {
+   "model_id": "upstage/solar-mini-4-5",
+   "name": "Upstage: Solar Mini 4.5 (Preview)",
+   "lab": "upstage",
+   "created": "2026-11-24",
+   "context_length": 524288,
+   "in_per_m": 0.01,
+   "out_per_m": 0.04,
+   "est_buy_usd": 0.06,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Upstage",
+   "pin_reason": "cheapest non-4-bit endpoint; benchmark the host first",
+   "endpoints": [
+    {
+     "provider": "Upstage",
+     "tag": "upstage/zdr",
+     "quantization": "unknown",
+     "in_per_m": 0.01,
+     "out_per_m": 0.04,
+     "tools": true,
+     "status": -5
+    }
+   ],
+   "endpoint_error": null,
+   "description": "Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 35B total and 3B active parameters and a 524K context window. It is a step...",
+   "priority": "medium",
+   "why": "Compact 35B/3B-active checkpoint from Upstage, whose Solar Pro 4 is already sealed on the ladder, but this release has only one endpoint and needs the host benchmarked before trusting the pin.",
+   "first_seen": "2026-11-30",
+   "new": true
+  },
+  {
+   "model_id": "upstage/solar-pro-4-contributor",
+   "name": "Upstage: Solar Pro 4 Contributor",
+   "lab": "upstage",
+   "created": "2026-11-24",
+   "context_length": 524288,
+   "in_per_m": 0.09,
+   "out_per_m": 0.36,
+   "est_buy_usd": 0.53,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Upstage",
+   "pin_reason": "cheapest non-4-bit endpoint; benchmark the host first",
+   "endpoints": [
+    {
+     "provider": "Upstage",
+     "tag": "upstage",
+     "quantization": "unknown",
+     "in_per_m": 0.09,
+     "out_per_m": 0.36,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "Solar Pro 4 Contributor is the same Solar Pro 4 model from Upstage, offered at a lower rate in exchange for allowing Upstage to use interaction data to improve its...",
+   "priority": "low",
+   "why": "The same Solar Pro 4 weights already sealed on the ladder, offered at a discount only in exchange for Upstage's use of interaction data; not a new checkpoint.",
+   "first_seen": "2026-11-30",
+   "new": true
+  },
+  {
+   "model_id": "xiaomi/mimo-v2.6-flash-mopd",
+   "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
+   "lab": "xiaomi",
+   "created": "2026-11-23",
+   "context_length": 1048576,
+   "in_per_m": 0.5,
+   "out_per_m": 1.0,
+   "est_buy_usd": 2.85,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Featherless",
+   "pin_reason": "cheapest non-4-bit endpoint; benchmark the host first",
+   "endpoints": [
+    {
+     "provider": "Featherless",
+     "tag": "featherless/fp8",
+     "quantization": "fp8",
+     "in_per_m": 0.5,
+     "out_per_m": 1.0,
+     "tools": true,
+     "status": -2
+    }
+   ],
+   "endpoint_error": null,
+   "description": "MiMo-V2.6-Flash-MOPD is an updated checkpoint of Xiaomi's MiMo-V2.6-Flash, a Mixture-of-Experts model with 309B total and 15B active parameters, a 1M-token context window, and native multimodal input. It adds a multi-teacher...",
+   "priority": "high",
+   "why": "New MiMo-V2.6-Flash checkpoint (multi-teacher distillation) from Xiaomi, whose MiMo-V2.5 and MiMo-V2.5-Pro are already sealed on the ladder; tool calling plus a usable Featherless pin.",
+   "first_seen": "2026-11-30",
+   "new": true
+  },
   {
    "model_id": "thinkingmachines/inkling-2-mini",
    "name": "Thinking Machines: Inkling 2 Mini",
@@ -67,7 +191,7 @@
    "priority": "medium",
    "why": "New Inkling-family checkpoint (thinkingmachines_inkling* already on the ladder) with tool calling, but every endpoint is fp4/nvfp4 quantized -- no full-precision pin to benchmark against.",
    "first_seen": "2026-11-23",
-   "new": true
+   "new": false
   },
   {
    "model_id": "radixark/daisyrose-27b",
@@ -98,7 +222,7 @@
    "priority": "low",
    "why": "RL-only fine-tune of qwen3.8-27b (already on the ladder as local_qwen3.8-27b) from an unlisted lab; not a new base model.",
    "first_seen": "2026-11-23",
-   "new": true
+   "new": false
   },
   {
    "model_id": "mistralai/pixtral-large-2502",
@@ -129,7 +253,7 @@
    "priority": "low",
    "why": "Vision/multimodal model (Pixtral line) with no tool calling, outside the NCRI text-reasoning scope.",
    "first_seen": "2026-11-23",
-   "new": true
+   "new": false
   },
   {
    "model_id": "google/gemini-4-neon",
@@ -196,7 +320,7 @@
    "priority": "high",
    "why": "New Gemini 4 tier (coding/agentic-focused) from Google, family already on the ladder across many Gemini generations; tools and a lab-run Google AI Studio pin.",
    "first_seen": "2026-11-23",
-   "new": true
+   "new": false
   },
   {
    "model_id": "openai/gpt-6.2-astra-pro",
@@ -254,7 +378,7 @@
    "priority": "low",
    "why": "Same weights as gpt-6.2-astra but forced into OpenAI's 'pro' reasoning mode, which spends far more compute per the model card -- a reasoning-forced variant, not a new checkpoint.",
    "first_seen": "2026-11-23",
-   "new": true
+   "new": false
   },
   {
    "model_id": "openai/gpt-6.2-astra",
@@ -321,7 +445,7 @@
    "priority": "high",
    "why": "OpenAI's new GPT-6.2 flagship, family already on the ladder (openai_gpt-6-astra and the gpt-5.x line); tool calling and a lab-run OpenAI pin.",
    "first_seen": "2026-11-23",
-   "new": true
+   "new": false
   },
   {
    "model_id": "openai/gpt-6.2-sol-pro",
@@ -379,7 +503,7 @@
    "priority": "low",
    "why": "Same weights as gpt-6.2-sol but forced into OpenAI's 'pro' reasoning mode (far higher compute per the model card) -- a reasoning-forced variant, not a new checkpoint.",
    "first_seen": "2026-11-23",
-   "new": true
+   "new": false
   },
   {
    "model_id": "openai/gpt-6.2-sol",
@@ -446,7 +570,7 @@
    "priority": "high",
    "why": "Upgrade to GPT-6.1 Sol from OpenAI, a frontier lab, with tool calling and a lab-run OpenAI pin.",
    "first_seen": "2026-11-23",
-   "new": true
+   "new": false
   },
   {
    "model_id": "tencent/hy4-flash",
@@ -477,7 +601,7 @@
    "priority": "medium",
    "why": "New Hy4 family checkpoint (tencent_hy3/hy3-preview/hy4-preview already on the ladder), but its only listed endpoint (Tencent fp8) carries an OpenRouter status of -5 -- no currently healthy pin.",
    "first_seen": "2026-11-23",
-   "new": true
+   "new": false
   },
   {
    "model_id": "qwen/qwen4-max",
@@ -508,7 +632,7 @@
    "priority": "high",
    "why": "Alibaba's new flagship Qwen4 generation, succeeding the extensive qwen3.x line already on the ladder; tool calling and a lab-run Alibaba pin.",
    "first_seen": "2026-11-23",
-   "new": true
+   "new": false
   },
   {
    "model_id": "google/gemini-4-hydrogen",
@@ -575,7 +699,7 @@
    "priority": "high",
    "why": "Gemini 4 family workhorse tier from Google, family already heavily represented on the ladder; tools and a lab-run Google AI Studio pin.",
    "first_seen": "2026-11-23",
-   "new": true
+   "new": false
   },
   {
    "model_id": "baidu/ernie-light-dt-1.0-intl",
@@ -606,7 +730,7 @@
    "priority": "medium",
    "why": "Baidu has only one prior ladder entry (ernie-4.5-vl), and this checkpoint's description (built on third-party GLM weights plus a proprietary sparse-attention layer) is an unusual lineage worth vetting before treating as a priority buy.",
    "first_seen": "2026-11-23",
-   "new": true
+   "new": false
   },
   {
    "model_id": "google/gemini-4-carbon",
@@ -673,7 +797,7 @@
    "priority": "high",
    "why": "Gemini 4 flagship-tier model from Google for coding/agentic/complex reasoning, family already on the ladder; tools and a lab-run Google AI Studio pin.",
    "first_seen": "2026-11-23",
-   "new": true
+   "new": false
   },
   {
    "model_id": "nex-agi/nex-n2.6",
@@ -704,7 +828,7 @@
    "priority": "low",
    "why": "Agentic fine-tune built on GLM-5.3-Flash (already on the ladder as z-ai_glm-5.3-flash) from an unlisted lab; not a new base model.",
    "first_seen": "2026-11-23",
-   "new": true
+   "new": false
   },
   {
    "model_id": "thinkingmachines/inkling-2-small",
@@ -780,7 +904,7 @@
    "priority": "high",
    "why": "New-generation checkpoint from Thinking Machines (family already on the ladder), with tool calling and a Together endpoint that is not flagged 4-bit, unlike the Mini variant.",
    "first_seen": "2026-11-23",
-   "new": true
+   "new": false
   },
   {
    "model_id": "anthropic/claude-fable-5.2",
@@ -838,7 +962,7 @@
    "priority": "high",
    "why": "New Claude Fable checkpoint from Anthropic, family already on the ladder (claude-fable-5, claude-fable-5.1); tool calling and a lab-run Anthropic pin.",
    "first_seen": "2026-11-23",
-   "new": true
+   "new": false
   },
   {
    "model_id": "meta/muse-ember",
@@ -878,7 +1002,7 @@
    "priority": "medium",
    "why": "New checkpoint in Meta's on-ladder Muse family (muse-glimmer-30b, muse-spark 1.1-1.3), but billed as the 'smallest and most efficient' Muse model, so likely near the floor rather than informative at the frontier.",
    "first_seen": "2026-11-23",
-   "new": true
+   "new": false
   },
   {
    "model_id": "liquid/lfm-3-1.7b",
@@ -1344,68 +1468,6 @@
    "description": "NVIDIA Nemotron 3.5 Super VL is an open multimodal mixture-of-experts model from NVIDIA, with 12B active parameters out of 120B total. It takes text, images, documents, GUI screenshots, and video...",
    "priority": "low",
    "why": "Vision-language variant on an unvetted host.",
-   "first_seen": "2026-11-07",
-   "new": false
-  },
-  {
-   "model_id": "unbiased/pareto-26.10",
-   "name": "Pareto 26.10",
-   "lab": "unbiased",
-   "created": "2026-10-15",
-   "context_length": 1048576,
-   "in_per_m": 0.8,
-   "out_per_m": 3.2,
-   "est_buy_usd": 4.68,
-   "tools": true,
-   "reasoning_param": false,
-   "pin": "Unbiased",
-   "pin_reason": "cheapest non-4-bit endpoint; benchmark the host first",
-   "endpoints": [
-    {
-     "provider": "Unbiased",
-     "tag": "unbiased",
-     "quantization": "unknown",
-     "in_per_m": 0.8,
-     "out_per_m": 3.2,
-     "tools": true,
-     "status": 0
-    }
-   ],
-   "endpoint_error": null,
-   "description": "Pareto is a multimodal composite model built for research, coding, and agentic workflows, while delivering frontier-level performance across a broad range of general-purpose tasks.",
-   "priority": "low",
-   "why": "Looks like a routing product rather than one model.",
-   "first_seen": "2026-11-07",
-   "new": false
-  },
-  {
-   "model_id": "unbiased/pareto-26.9",
-   "name": "Pareto 26.9",
-   "lab": "unbiased",
-   "created": "2026-10-13",
-   "context_length": 262144,
-   "in_per_m": 2.5,
-   "out_per_m": 7.5,
-   "est_buy_usd": 14.44,
-   "tools": true,
-   "reasoning_param": false,
-   "pin": "Unbiased",
-   "pin_reason": "cheapest non-4-bit endpoint; benchmark the host first",
-   "endpoints": [
-    {
-     "provider": "Unbiased",
-     "tag": "unbiased",
-     "quantization": "unknown",
-     "in_per_m": 2.5,
-     "out_per_m": 7.5,
-     "tools": true,
-     "status": 0
-    }
-   ],
-   "endpoint_error": null,
-   "description": "Pareto is a multimodal composite model built for research, coding, and agentic workflows, while delivering frontier-level performance across a broad range of general-purpose tasks.",
-   "priority": "low",
-   "why": "Looks like a routing product rather than one model.",
    "first_seen": "2026-11-07",
    "new": false
   },
