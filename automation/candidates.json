@@ -1,16 +1,266 @@
 {
- "scanned_utc": "2026-11-30T09:08:34+00:00",
- "window_start_utc": "2026-11-21T09:09:20+00:00",
- "openrouter_balance_usd": 261.93,
- "n_catalogue": 436,
+ "scanned_utc": "2026-12-07T09:08:02+00:00",
+ "window_start_utc": "2026-11-28T09:08:34+00:00",
+ "openrouter_balance_usd": 215.26,
+ "n_catalogue": 428,
  "skipped": {
-  "known": 174,
-  "seen": 40,
-  "old": 119,
-  "variant": 99,
+  "known": 179,
+  "seen": 32,
+  "old": 106,
+  "variant": 107,
   "not_text": 0
  },
  "candidates": [
+  {
+   "model_id": "stealth/tinsel-alpha",
+   "name": "Tinsel Alpha",
+   "lab": "stealth",
+   "created": "2026-12-04",
+   "context_length": 1048576,
+   "in_per_m": 0.0,
+   "out_per_m": 0.0,
+   "est_buy_usd": 0.0,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Stealth",
+   "pin_reason": "cheapest non-4-bit endpoint; benchmark the host first",
+   "endpoints": [
+    {
+     "provider": "Stealth",
+     "tag": "stealth",
+     "quantization": "unknown",
+     "in_per_m": 0.0,
+     "out_per_m": 0.0,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,...",
+   "priority": "low",
+   "why": "Small single-purpose coding/tool-use model from an unidentified stealth lab; free but narrow in scope, not a general-reasoning release.",
+   "first_seen": "2026-12-07",
+   "new": true
+  },
+  {
+   "model_id": "minimax/minimax-m4",
+   "name": "MiniMax: MiniMax M4",
+   "lab": "minimax",
+   "created": "2026-12-03",
+   "context_length": 1000000,
+   "in_per_m": 0.8,
+   "out_per_m": 3.1,
+   "est_buy_usd": 4.67,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Minimax",
+   "pin_reason": "lab's own endpoint",
+   "endpoints": [
+    {
+     "provider": "Minimax",
+     "tag": "minimax",
+     "quantization": "unknown",
+     "in_per_m": 0.8,
+     "out_per_m": 3.1,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon...",
+   "priority": "high",
+   "why": "New MiniMax flagship checkpoint (minimax-m3/m2.5/m2.7 already sealed on the ladder) with tool calling and a usable lab-endpoint pin.",
+   "first_seen": "2026-12-07",
+   "new": true
+  },
+  {
+   "model_id": "amazon/ergo-1.0",
+   "name": "Amazon Ergo",
+   "lab": "amazon",
+   "created": "2026-12-01",
+   "context_length": 1048576,
+   "in_per_m": 1.0,
+   "out_per_m": 3.0,
+   "est_buy_usd": 5.78,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Amazon Bedrock",
+   "pin_reason": "lab's own endpoint",
+   "endpoints": [
+    {
+     "provider": "Chutes",
+     "tag": "chutes/mxfp4",
+     "quantization": "mxfp4",
+     "in_per_m": 0.765,
+     "out_per_m": 2.385,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Relace",
+     "tag": "relace/mxfp4",
+     "quantization": "mxfp4",
+     "in_per_m": 0.8,
+     "out_per_m": 2.5,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "InferenceNet",
+     "tag": "inference-net/mxfp4/us",
+     "quantization": "mxfp4",
+     "in_per_m": 0.9,
+     "out_per_m": 2.7,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "InferenceNet",
+     "tag": "inference-net/mxfp4",
+     "quantization": "mxfp4",
+     "in_per_m": 0.9,
+     "out_per_m": 2.7,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Wafer",
+     "tag": "wafer/mxfp4",
+     "quantization": "mxfp4",
+     "in_per_m": 1.0,
+     "out_per_m": 3.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "PrimaLabs",
+     "tag": "primalabs",
+     "quantization": "unknown",
+     "in_per_m": 1.0,
+     "out_per_m": 3.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "AkashML",
+     "tag": "akashml/fp4",
+     "quantization": "fp4",
+     "in_per_m": 1.0,
+     "out_per_m": 3.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Pareto Inference",
+     "tag": "pareto-inference/mxfp4",
+     "quantization": "mxfp4",
+     "in_per_m": 1.0,
+     "out_per_m": 3.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Reka",
+     "tag": "reka",
+     "quantization": "unknown",
+     "in_per_m": 1.0,
+     "out_per_m": 3.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Io Net",
+     "tag": "io-net/fp4",
+     "quantization": "fp4",
+     "in_per_m": 1.0,
+     "out_per_m": 3.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Featherless",
+     "tag": "featherless/mxfp4",
+     "quantization": "mxfp4",
+     "in_per_m": 1.0,
+     "out_per_m": 3.0,
+     "tools": false,
+     "status": 0
+    },
+    {
+     "provider": "Morph",
+     "tag": "morph/fp4",
+     "quantization": "fp4",
+     "in_per_m": 1.0,
+     "out_per_m": 3.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Amazon Bedrock",
+     "tag": "amazon-bedrock/global",
+     "quantization": "unknown",
+     "in_per_m": 1.0,
+     "out_per_m": 3.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Amazon Bedrock",
+     "tag": "amazon-bedrock/us",
+     "quantization": "unknown",
+     "in_per_m": 1.1,
+     "out_per_m": 3.3,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
+   "priority": "high",
+   "why": "New open-weight flagship-scale MoE (1.1T/55B active) from Amazon, whose nova-pro-v1 is already on the ladder, with tool calling and an own-endpoint pin.",
+   "first_seen": "2026-12-07",
+   "new": true
+  },
+  {
+   "model_id": "stepfun/step-5",
+   "name": "StepFun: Step 5",
+   "lab": "stepfun",
+   "created": "2026-11-30",
+   "context_length": 1048576,
+   "in_per_m": 1.0,
+   "out_per_m": 2.7,
+   "est_buy_usd": 5.75,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Together",
+   "pin_reason": "cheapest non-4-bit endpoint; benchmark the host first",
+   "endpoints": [
+    {
+     "provider": "Together",
+     "tag": "together",
+     "quantization": "unknown",
+     "in_per_m": 1.0,
+     "out_per_m": 2.7,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "StepFun",
+     "tag": "stepfun/fp8",
+     "quantization": "fp8",
+     "in_per_m": 1.0,
+     "out_per_m": 2.7,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "Step 5 is StepFun\u2019s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters. Compared with Step 5 Preview, it...",
+   "priority": "medium",
+   "why": "StepFun has no prior ladder entry; a serious-looking 600B/27B-active flagship but on an unvetted Together pin that needs benchmarking before trust.",
+   "first_seen": "2026-12-07",
+   "new": true
+  },
   {
    "model_id": "inclusionai/lingsante-3.1-air-vl",
    "name": "inclusionAI: LingSante 3.1 Air VL",
@@ -40,7 +290,7 @@
    "priority": "low",
    "why": "Single-purpose medical vision-language model (scans, skin/meal photos); its only endpoint is 4-bit (fp4), so there is no usable non-4-bit pin.",
    "first_seen": "2026-11-30",
-   "new": true
+   "new": false
   },
   {
    "model_id": "upstage/solar-mini-4-5",
@@ -71,7 +321,7 @@
    "priority": "medium",
    "why": "Compact 35B/3B-active checkpoint from Upstage, whose Solar Pro 4 is already sealed on the ladder, but this release has only one endpoint and needs the host benchmarked before trusting the pin.",
    "first_seen": "2026-11-30",
-   "new": true
+   "new": false
   },
   {
    "model_id": "upstage/solar-pro-4-contributor",
@@ -102,7 +352,7 @@
    "priority": "low",
    "why": "The same Solar Pro 4 weights already sealed on the ladder, offered at a discount only in exchange for Upstage's use of interaction data; not a new checkpoint.",
    "first_seen": "2026-11-30",
-   "new": true
+   "new": false
   },
   {
    "model_id": "xiaomi/mimo-v2.6-flash-mopd",
@@ -133,7 +383,7 @@
    "priority": "high",
    "why": "New MiMo-V2.6-Flash checkpoint (multi-teacher distillation) from Xiaomi, whose MiMo-V2.5 and MiMo-V2.5-Pro are already sealed on the ladder; tool calling plus a usable Featherless pin.",
    "first_seen": "2026-11-30",
-   "new": true
+   "new": false
   },
   {
    "model_id": "thinkingmachines/inkling-2-mini",
@@ -399,37 +649,6 @@
    "description": "ERNIE-Light-DT-1.0 is based on open-source GLM models and includes research findings from Baidu Search's Lightning large model. It features Baidu Sparse Attention (BSA), a unique sparse attention mechanism developed by...",
    "priority": "medium",
    "why": "Baidu has only one prior ladder entry (ernie-4.5-vl), and this checkpoint's description (built on third-party GLM weights plus a proprietary sparse-attention layer) is an unusual lineage worth vetting before treating as a priority buy.",
-   "first_seen": "2026-11-23",
-   "new": false
-  },
-  {
-   "model_id": "nex-agi/nex-n2.6",
-   "name": "Nex AGI: Nex-N2.6",
-   "lab": "nex-agi",
-   "created": "2026-11-10",
-   "context_length": 262144,
-   "in_per_m": 0.12,
-   "out_per_m": 0.4,
-   "est_buy_usd": 0.7,
-   "tools": true,
-   "reasoning_param": true,
-   "pin": "Nex AGI",
-   "pin_reason": "cheapest non-4-bit endpoint; benchmark the host first",
-   "endpoints": [
-    {
-     "provider": "Nex AGI",
-     "tag": "nex-agi/fp8",
-     "quantization": "fp8",
-     "in_per_m": 0.12,
-     "out_per_m": 0.4,
-     "tools": true,
-     "status": 0
-    }
-   ],
-   "endpoint_error": null,
-   "description": "Nex-N2.6 is an agentic model from Nex AGI, built on [GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash-BF16) with about 321B parameters. It is suited for computer use, coding, and long-horizon tasks that involve tools. Compared with...",
-   "priority": "low",
-   "why": "Agentic fine-tune built on GLM-5.3-Flash (already on the ladder as z-ai_glm-5.3-flash) from an unlisted lab; not a new base model.",
    "first_seen": "2026-11-23",
    "new": false
   },
@@ -843,68 +1062,6 @@
    "new": false
   },
   {
-   "model_id": "moondream/moondream3-preview",
-   "name": "Moondream: Moondream 3 Preview",
-   "lab": "moondream",
-   "created": "2026-10-15",
-   "context_length": 32000,
-   "in_per_m": 0.3,
-   "out_per_m": 2.5,
-   "est_buy_usd": 1.85,
-   "tools": false,
-   "reasoning_param": true,
-   "pin": "PrimeIntellect",
-   "pin_reason": "cheapest non-4-bit endpoint; benchmark the host first",
-   "endpoints": [
-    {
-     "provider": "PrimeIntellect",
-     "tag": "primeintellect/fp8",
-     "quantization": "fp8",
-     "in_per_m": 0.3,
-     "out_per_m": 2.5,
-     "tools": false,
-     "status": 0
-    }
-   ],
-   "endpoint_error": null,
-   "description": "Moondream 3 Preview is a vision-language model from Moondream with 9B total parameters and 2B active (mixture-of-experts). It handles visual question answering, captioning, OCR, and visual reasoning over images, with...",
-   "priority": "low",
-   "why": "Vision model, no tool calling.",
-   "first_seen": "2026-11-07",
-   "new": false
-  },
-  {
-   "model_id": "moondream/moondream3.1-9b-a2b",
-   "name": "Moondream: Moondream 3.1",
-   "lab": "moondream",
-   "created": "2026-10-15",
-   "context_length": 32000,
-   "in_per_m": 0.3,
-   "out_per_m": 2.5,
-   "est_buy_usd": 1.85,
-   "tools": false,
-   "reasoning_param": true,
-   "pin": "PrimeIntellect",
-   "pin_reason": "cheapest non-4-bit endpoint; benchmark the host first",
-   "endpoints": [
-    {
-     "provider": "PrimeIntellect",
-     "tag": "primeintellect/fp8",
-     "quantization": "fp8",
-     "in_per_m": 0.3,
-     "out_per_m": 2.5,
-     "tools": false,
-     "status": 0
-    }
-   ],
-   "endpoint_error": null,
-   "description": "Moondream 3.1 is a vision-language model from Moondream, the successor to Moondream 3 Preview, with 9B total parameters and 2B active (mixture-of-experts). It handles visual question answering, captioning, OCR, and...",
-   "priority": "low",
-   "why": "Vision model, no tool calling.",
-   "first_seen": "2026-11-07",
-   "new": false
-  },
-  {
    "model_id": "nvidia/nemotron-3.5-super-vl",
    "name": "NVIDIA: Nemotron 3.5 Super VL",
    "lab": "nvidia",
@@ -1106,55 +1263,6 @@
    "description": "Extract is a description-driven entity extraction model from ScaleDown. Instead of a fixed set of entity types, callers describe the fields they want in plain English through `provider.options.scaledown.entities`, and the...",
    "priority": "low",
    "why": "Single-purpose extractor, not a general model.",
-   "first_seen": "2026-11-07",
-   "new": false
-  },
-  {
-   "model_id": "stepfun/step-5-preview",
-   "name": "StepFun: Step 5 Preview",
-   "lab": "stepfun",
-   "created": "2026-10-08",
-   "context_length": 1048576,
-   "in_per_m": 1.0,
-   "out_per_m": 2.7,
-   "est_buy_usd": 5.75,
-   "tools": true,
-   "reasoning_param": true,
-   "pin": "GMICloud",
-   "pin_reason": "cheapest non-4-bit endpoint; benchmark the host first",
-   "endpoints": [
-    {
-     "provider": "GMICloud",
-     "tag": "gmicloud/fp8",
-     "quantization": "fp8",
-     "in_per_m": 1.0,
-     "out_per_m": 2.7,
-     "tools": true,
-     "status": 0
-    },
-    {
-     "provider": "Featherless",
-     "tag": "featherless/fp4",
-     "quantization": "fp4",
-     "in_per_m": 1.0,
-     "out_per_m": 2.7,
-     "tools": true,
-     "status": 0
-    },
-    {
-     "provider": "StepFun",
-     "tag": "stepfun/fp8",
-     "quantization": "fp8",
-     "in_per_m": 1.0,
-     "out_per_m": 2.7,
-     "tools": true,
-     "status": 0
-    }
-   ],
-   "endpoint_error": null,
-   "description": "Step 5 Preview is StepFun's flagship model for agentic work, built on a sparse Mixture-of-Experts architecture (27B active / 600B total parameters). It performs strongly in software engineering and professional...",
-   "priority": "medium",
-   "why": "New StepFun generation, but only on an unvetted host.",
    "first_seen": "2026-11-07",
    "new": false
   },
