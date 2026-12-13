@@ -1,0 +1,1590 @@
+{
+ "scanned_utc": "2026-12-07T09:08:02+00:00",
+ "window_start_utc": "2026-11-28T09:08:34+00:00",
+ "openrouter_balance_usd": 215.26,
+ "n_catalogue": 428,
+ "skipped": {
+  "known": 179,
+  "seen": 32,
+  "old": 106,
+  "variant": 107,
+  "not_text": 0
+ },
+ "candidates": [
+  {
+   "model_id": "stealth/tinsel-alpha",
+   "name": "Tinsel Alpha",
+   "lab": "stealth",
+   "created": "2026-12-04",
+   "context_length": 1048576,
+   "in_per_m": 0.0,
+   "out_per_m": 0.0,
+   "est_buy_usd": 0.0,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Stealth",
+   "pin_reason": "cheapest non-4-bit endpoint; benchmark the host first",
+   "endpoints": [
+    {
+     "provider": "Stealth",
+     "tag": "stealth",
+     "quantization": "unknown",
+     "in_per_m": 0.0,
+     "out_per_m": 0.0,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,...",
+   "priority": "low",
+   "why": "Small single-purpose coding/tool-use model from an unidentified stealth lab; free but narrow in scope, not a general-reasoning release.",
+   "first_seen": "2026-12-07",
+   "new": true
+  },
+  {
+   "model_id": "minimax/minimax-m4",
+   "name": "MiniMax: MiniMax M4",
+   "lab": "minimax",
+   "created": "2026-12-03",
+   "context_length": 1000000,
+   "in_per_m": 0.8,
+   "out_per_m": 3.1,
+   "est_buy_usd": 4.67,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Minimax",
+   "pin_reason": "lab's own endpoint",
+   "endpoints": [
+    {
+     "provider": "Minimax",
+     "tag": "minimax",
+     "quantization": "unknown",
+     "in_per_m": 0.8,
+     "out_per_m": 3.1,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon...",
+   "priority": "high",
+   "why": "New MiniMax flagship checkpoint (minimax-m3/m2.5/m2.7 already sealed on the ladder) with tool calling and a usable lab-endpoint pin.",
+   "first_seen": "2026-12-07",
+   "new": true
+  },
+  {
+   "model_id": "amazon/ergo-1.0",
+   "name": "Amazon Ergo",
+   "lab": "amazon",
+   "created": "2026-12-01",
+   "context_length": 1048576,
+   "in_per_m": 1.0,
+   "out_per_m": 3.0,
+   "est_buy_usd": 5.78,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Amazon Bedrock",
+   "pin_reason": "lab's own endpoint",
+   "endpoints": [
+    {
+     "provider": "Chutes",
+     "tag": "chutes/mxfp4",
+     "quantization": "mxfp4",
+     "in_per_m": 0.765,
+     "out_per_m": 2.385,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Relace",
+     "tag": "relace/mxfp4",
+     "quantization": "mxfp4",
+     "in_per_m": 0.8,
+     "out_per_m": 2.5,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "InferenceNet",
+     "tag": "inference-net/mxfp4/us",
+     "quantization": "mxfp4",
+     "in_per_m": 0.9,
+     "out_per_m": 2.7,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "InferenceNet",
+     "tag": "inference-net/mxfp4",
+     "quantization": "mxfp4",
+     "in_per_m": 0.9,
+     "out_per_m": 2.7,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Wafer",
+     "tag": "wafer/mxfp4",
+     "quantization": "mxfp4",
+     "in_per_m": 1.0,
+     "out_per_m": 3.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "PrimaLabs",
+     "tag": "primalabs",
+     "quantization": "unknown",
+     "in_per_m": 1.0,
+     "out_per_m": 3.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "AkashML",
+     "tag": "akashml/fp4",
+     "quantization": "fp4",
+     "in_per_m": 1.0,
+     "out_per_m": 3.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Pareto Inference",
+     "tag": "pareto-inference/mxfp4",
+     "quantization": "mxfp4",
+     "in_per_m": 1.0,
+     "out_per_m": 3.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Reka",
+     "tag": "reka",
+     "quantization": "unknown",
+     "in_per_m": 1.0,
+     "out_per_m": 3.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Io Net",
+     "tag": "io-net/fp4",
+     "quantization": "fp4",
+     "in_per_m": 1.0,
+     "out_per_m": 3.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Featherless",
+     "tag": "featherless/mxfp4",
+     "quantization": "mxfp4",
+     "in_per_m": 1.0,
+     "out_per_m": 3.0,
+     "tools": false,
+     "status": 0
+    },
+    {
+     "provider": "Morph",
+     "tag": "morph/fp4",
+     "quantization": "fp4",
+     "in_per_m": 1.0,
+     "out_per_m": 3.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Amazon Bedrock",
+     "tag": "amazon-bedrock/global",
+     "quantization": "unknown",
+     "in_per_m": 1.0,
+     "out_per_m": 3.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Amazon Bedrock",
+     "tag": "amazon-bedrock/us",
+     "quantization": "unknown",
+     "in_per_m": 1.1,
+     "out_per_m": 3.3,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
+   "priority": "high",
+   "why": "New open-weight flagship-scale MoE (1.1T/55B active) from Amazon, whose nova-pro-v1 is already on the ladder, with tool calling and an own-endpoint pin.",
+   "first_seen": "2026-12-07",
+   "new": true
+  },
+  {
+   "model_id": "stepfun/step-5",
+   "name": "StepFun: Step 5",
+   "lab": "stepfun",
+   "created": "2026-11-30",
+   "context_length": 1048576,
+   "in_per_m": 1.0,
+   "out_per_m": 2.7,
+   "est_buy_usd": 5.75,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Together",
+   "pin_reason": "cheapest non-4-bit endpoint; benchmark the host first",
+   "endpoints": [
+    {
+     "provider": "Together",
+     "tag": "together",
+     "quantization": "unknown",
+     "in_per_m": 1.0,
+     "out_per_m": 2.7,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "StepFun",
+     "tag": "stepfun/fp8",
+     "quantization": "fp8",
+     "in_per_m": 1.0,
+     "out_per_m": 2.7,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "Step 5 is StepFun\u2019s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters. Compared with Step 5 Preview, it...",
+   "priority": "medium",
+   "why": "StepFun has no prior ladder entry; a serious-looking 600B/27B-active flagship but on an unvetted Together pin that needs benchmarking before trust.",
+   "first_seen": "2026-12-07",
+   "new": true
+  },
+  {
+   "model_id": "inclusionai/lingsante-3.1-air-vl",
+   "name": "inclusionAI: LingSante 3.1 Air VL",
+   "lab": "inclusionai",
+   "created": "2026-11-26",
+   "context_length": 131072,
+   "in_per_m": 0.06,
+   "out_per_m": 0.18,
+   "est_buy_usd": 0.35,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": null,
+   "pin_reason": "no endpoint that is not 4-bit or on the avoid list",
+   "endpoints": [
+    {
+     "provider": "DeepInfra",
+     "tag": "deepinfra/fp4",
+     "quantization": "fp4",
+     "in_per_m": 0.06,
+     "out_per_m": 0.18,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "LingSante 3.1 Air VL is inclusionAI's medical vision-language model, a 124B total / 5.5B active MoE. It takes text and up to 16 images (scans, skin and meal photos, lab...",
+   "priority": "low",
+   "why": "Single-purpose medical vision-language model (scans, skin/meal photos); its only endpoint is 4-bit (fp4), so there is no usable non-4-bit pin.",
+   "first_seen": "2026-11-30",
+   "new": false
+  },
+  {
+   "model_id": "upstage/solar-mini-4-5",
+   "name": "Upstage: Solar Mini 4.5 (Preview)",
+   "lab": "upstage",
+   "created": "2026-11-24",
+   "context_length": 524288,
+   "in_per_m": 0.01,
+   "out_per_m": 0.04,
+   "est_buy_usd": 0.06,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Upstage",
+   "pin_reason": "cheapest non-4-bit endpoint; benchmark the host first",
+   "endpoints": [
+    {
+     "provider": "Upstage",
+     "tag": "upstage/zdr",
+     "quantization": "unknown",
+     "in_per_m": 0.01,
+     "out_per_m": 0.04,
+     "tools": true,
+     "status": -5
+    }
+   ],
+   "endpoint_error": null,
+   "description": "Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 35B total and 3B active parameters and a 524K context window. It is a step...",
+   "priority": "medium",
+   "why": "Compact 35B/3B-active checkpoint from Upstage, whose Solar Pro 4 is already sealed on the ladder, but this release has only one endpoint and needs the host benchmarked before trusting the pin.",
+   "first_seen": "2026-11-30",
+   "new": false
+  },
+  {
+   "model_id": "upstage/solar-pro-4-contributor",
+   "name": "Upstage: Solar Pro 4 Contributor",
+   "lab": "upstage",
+   "created": "2026-11-24",
+   "context_length": 524288,
+   "in_per_m": 0.09,
+   "out_per_m": 0.36,
+   "est_buy_usd": 0.53,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Upstage",
+   "pin_reason": "cheapest non-4-bit endpoint; benchmark the host first",
+   "endpoints": [
+    {
+     "provider": "Upstage",
+     "tag": "upstage",
+     "quantization": "unknown",
+     "in_per_m": 0.09,
+     "out_per_m": 0.36,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "Solar Pro 4 Contributor is the same Solar Pro 4 model from Upstage, offered at a lower rate in exchange for allowing Upstage to use interaction data to improve its...",
+   "priority": "low",
+   "why": "The same Solar Pro 4 weights already sealed on the ladder, offered at a discount only in exchange for Upstage's use of interaction data; not a new checkpoint.",
+   "first_seen": "2026-11-30",
+   "new": false
+  },
+  {
+   "model_id": "xiaomi/mimo-v2.6-flash-mopd",
+   "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
+   "lab": "xiaomi",
+   "created": "2026-11-23",
+   "context_length": 1048576,
+   "in_per_m": 0.5,
+   "out_per_m": 1.0,
+   "est_buy_usd": 2.85,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Featherless",
+   "pin_reason": "cheapest non-4-bit endpoint; benchmark the host first",
+   "endpoints": [
+    {
+     "provider": "Featherless",
+     "tag": "featherless/fp8",
+     "quantization": "fp8",
+     "in_per_m": 0.5,
+     "out_per_m": 1.0,
+     "tools": true,
+     "status": -2
+    }
+   ],
+   "endpoint_error": null,
+   "description": "MiMo-V2.6-Flash-MOPD is an updated checkpoint of Xiaomi's MiMo-V2.6-Flash, a Mixture-of-Experts model with 309B total and 15B active parameters, a 1M-token context window, and native multimodal input. It adds a multi-teacher...",
+   "priority": "high",
+   "why": "New MiMo-V2.6-Flash checkpoint (multi-teacher distillation) from Xiaomi, whose MiMo-V2.5 and MiMo-V2.5-Pro are already sealed on the ladder; tool calling plus a usable Featherless pin.",
+   "first_seen": "2026-11-30",
+   "new": false
+  },
+  {
+   "model_id": "thinkingmachines/inkling-2-mini",
+   "name": "Thinking Machines: Inkling 2 Mini",
+   "lab": "thinkingmachines",
+   "created": "2026-11-21",
+   "context_length": 1048576,
+   "in_per_m": 0.075,
+   "out_per_m": 0.3,
+   "est_buy_usd": 0.44,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Io Net",
+   "pin_reason": "cheapest non-4-bit endpoint; benchmark the host first",
+   "endpoints": [
+    {
+     "provider": "PrimeIntellect",
+     "tag": "primeintellect/flex",
+     "quantization": "fp4",
+     "in_per_m": 0.0375,
+     "out_per_m": 0.15,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "PrimeIntellect",
+     "tag": "primeintellect/fp4",
+     "quantization": "fp4",
+     "in_per_m": 0.075,
+     "out_per_m": 0.3,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "PrimeIntellect",
+     "tag": "primeintellect/prime",
+     "quantization": "fp4",
+     "in_per_m": 0.12,
+     "out_per_m": 0.5,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Io Net",
+     "tag": "io-net/nvfp4",
+     "quantization": "nvfp4",
+     "in_per_m": 0.12,
+     "out_per_m": 0.5,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared...",
+   "priority": "medium",
+   "why": "New Inkling-family checkpoint (thinkingmachines_inkling* already on the ladder) with tool calling, but every endpoint is fp4/nvfp4 quantized -- no full-precision pin to benchmark against.",
+   "first_seen": "2026-11-23",
+   "new": false
+  },
+  {
+   "model_id": "radixark/daisyrose-27b",
+   "name": "RadixArk: DaisyRose 27B",
+   "lab": "radixark",
+   "created": "2026-11-21",
+   "context_length": 262144,
+   "in_per_m": 0.15,
+   "out_per_m": 1.875,
+   "est_buy_usd": 0.97,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "DeepInfra",
+   "pin_reason": "cheapest non-4-bit endpoint; benchmark the host first",
+   "endpoints": [
+    {
+     "provider": "DeepInfra",
+     "tag": "deepinfra/bf16",
+     "quantization": "bf16",
+     "in_per_m": 0.15,
+     "out_per_m": 1.875,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "DaisyRose 27B is an open-weight multimodal reasoning model from RadixArk, trained from [Qwen3.8 27B](https://openrouter.ai/qwen/qwen3.8-27b) using reinforcement learning only on long-horizon agent tasks, with no supervised fine-tuning or distillation. It is...",
+   "priority": "low",
+   "why": "RL-only fine-tune of qwen3.8-27b (already on the ladder as local_qwen3.8-27b) from an unlisted lab; not a new base model.",
+   "first_seen": "2026-11-23",
+   "new": false
+  },
+  {
+   "model_id": "mistralai/pixtral-large-2502",
+   "name": "Mistral: Pixtral Large 2502",
+   "lab": "mistralai",
+   "created": "2026-11-20",
+   "context_length": 128000,
+   "in_per_m": 2.0,
+   "out_per_m": 6.0,
+   "est_buy_usd": 11.55,
+   "tools": false,
+   "reasoning_param": false,
+   "pin": "Amazon Bedrock",
+   "pin_reason": "cheapest non-4-bit endpoint; benchmark the host first",
+   "endpoints": [
+    {
+     "provider": "Amazon Bedrock",
+     "tag": "amazon-bedrock",
+     "quantization": "unknown",
+     "in_per_m": 2.0,
+     "out_per_m": 6.0,
+     "tools": false,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "Pixtral Large 2502 is the February 2025 version of Mistral AI's large multimodal model, following [Pixtral Large 2411](https://openrouter.ai/mistralai/pixtral-large-2411). It accepts text and image input, including documents, charts, and natural images,...",
+   "priority": "low",
+   "why": "Vision/multimodal model (Pixtral line) with no tool calling, outside the NCRI text-reasoning scope.",
+   "first_seen": "2026-11-23",
+   "new": false
+  },
+  {
+   "model_id": "openai/gpt-6.2-astra-pro",
+   "name": "OpenAI: GPT-6.2 Astra Pro",
+   "lab": "openai",
+   "created": "2026-11-17",
+   "context_length": 1050000,
+   "in_per_m": 8.0,
+   "out_per_m": 40.0,
+   "est_buy_usd": 47.4,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "OpenAI",
+   "pin_reason": "lab's own endpoint",
+   "endpoints": [
+    {
+     "provider": "OpenAI",
+     "tag": "openai",
+     "quantization": "unknown",
+     "in_per_m": 8.0,
+     "out_per_m": 40.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Azure",
+     "tag": "azure",
+     "quantization": "unknown",
+     "in_per_m": 8.0,
+     "out_per_m": 40.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "OpenAI",
+     "tag": "openai/fast",
+     "quantization": "unknown",
+     "in_per_m": 16.0,
+     "out_per_m": 80.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "OpenAI",
+     "tag": "openai/ultrafast",
+     "quantization": "unknown",
+     "in_per_m": 24.0,
+     "out_per_m": 120.0,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "GPT-6.2 Astra Pro is the same underlying model as [GPT-6.2 Astra](https://openrouter.ai/openai/gpt-6.2-astra), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. **Cost note:** pro mode spends far more...",
+   "priority": "low",
+   "why": "Same weights as gpt-6.2-astra but forced into OpenAI's 'pro' reasoning mode, which spends far more compute per the model card -- a reasoning-forced variant, not a new checkpoint.",
+   "first_seen": "2026-11-23",
+   "new": false
+  },
+  {
+   "model_id": "openai/gpt-6.2-sol-pro",
+   "name": "OpenAI: GPT-6.2 Sol Pro",
+   "lab": "openai",
+   "created": "2026-11-17",
+   "context_length": 1050000,
+   "in_per_m": 2.0,
+   "out_per_m": 10.0,
+   "est_buy_usd": 11.85,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "OpenAI",
+   "pin_reason": "lab's own endpoint",
+   "endpoints": [
+    {
+     "provider": "OpenAI",
+     "tag": "openai",
+     "quantization": "unknown",
+     "in_per_m": 2.0,
+     "out_per_m": 10.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Azure",
+     "tag": "azure",
+     "quantization": "unknown",
+     "in_per_m": 2.0,
+     "out_per_m": 10.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "OpenAI",
+     "tag": "openai/fast",
+     "quantization": "unknown",
+     "in_per_m": 4.0,
+     "out_per_m": 20.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "OpenAI",
+     "tag": "openai/ultrafast",
+     "quantization": "unknown",
+     "in_per_m": 6.0,
+     "out_per_m": 30.0,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "GPT-6.2 Sol Pro is the same underlying model as [GPT-6.2 Sol](https://openrouter.ai/openai/gpt-6.2-sol), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. **Cost note:** pro mode spends far more...",
+   "priority": "low",
+   "why": "Same weights as gpt-6.2-sol but forced into OpenAI's 'pro' reasoning mode (far higher compute per the model card) -- a reasoning-forced variant, not a new checkpoint.",
+   "first_seen": "2026-11-23",
+   "new": false
+  },
+  {
+   "model_id": "baidu/ernie-light-dt-1.0-intl",
+   "name": "Baidu: ERNIE-Light-DT-1.0",
+   "lab": "baidu",
+   "created": "2026-11-10",
+   "context_length": 1024000,
+   "in_per_m": 1.13,
+   "out_per_m": 3.94,
+   "est_buy_usd": 6.57,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Baidu",
+   "pin_reason": "lab's own endpoint",
+   "endpoints": [
+    {
+     "provider": "Baidu",
+     "tag": "baidu",
+     "quantization": "unknown",
+     "in_per_m": 1.13,
+     "out_per_m": 3.94,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "ERNIE-Light-DT-1.0 is based on open-source GLM models and includes research findings from Baidu Search's Lightning large model. It features Baidu Sparse Attention (BSA), a unique sparse attention mechanism developed by...",
+   "priority": "medium",
+   "why": "Baidu has only one prior ladder entry (ernie-4.5-vl), and this checkpoint's description (built on third-party GLM weights plus a proprietary sparse-attention layer) is an unusual lineage worth vetting before treating as a priority buy.",
+   "first_seen": "2026-11-23",
+   "new": false
+  },
+  {
+   "model_id": "thinkingmachines/inkling-2-small",
+   "name": "Thinking Machines: Inkling 2 Small",
+   "lab": "thinkingmachines",
+   "created": "2026-11-09",
+   "context_length": 1048576,
+   "in_per_m": 0.3,
+   "out_per_m": 1.0,
+   "est_buy_usd": 1.74,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Modal",
+   "pin_reason": "cheapest non-4-bit endpoint; benchmark the host first",
+   "endpoints": [
+    {
+     "provider": "PrimeIntellect",
+     "tag": "primeintellect/fp4",
+     "quantization": "fp4",
+     "in_per_m": 0.15,
+     "out_per_m": 0.5,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "DeepInfra",
+     "tag": "deepinfra/fp4",
+     "quantization": "fp4",
+     "in_per_m": 0.285,
+     "out_per_m": 0.95,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Modal",
+     "tag": "modal/nvfp4",
+     "quantization": "nvfp4",
+     "in_per_m": 0.3,
+     "out_per_m": 1.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Nebius",
+     "tag": "nebius/fp4",
+     "quantization": "fp4",
+     "in_per_m": 0.3,
+     "out_per_m": 1.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Together",
+     "tag": "together",
+     "quantization": "unknown",
+     "in_per_m": 0.3,
+     "out_per_m": 1.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Cloudflare",
+     "tag": "cloudflare",
+     "quantization": "unknown",
+     "in_per_m": 0.3,
+     "out_per_m": 1.0,
+     "tools": true,
+     "status": -5
+    }
+   ],
+   "endpoint_error": null,
+   "description": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total. It is the first model in the second...",
+   "priority": "high",
+   "why": "New-generation checkpoint from Thinking Machines (family already on the ladder), with tool calling and a Together endpoint that is not flagged 4-bit, unlike the Mini variant.",
+   "first_seen": "2026-11-23",
+   "new": false
+  },
+  {
+   "model_id": "meta/muse-ember",
+   "name": "Meta: Muse Ember",
+   "lab": "meta",
+   "created": "2026-11-09",
+   "context_length": 1048576,
+   "in_per_m": 0.1,
+   "out_per_m": 0.5,
+   "est_buy_usd": 0.59,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Google",
+   "pin_reason": "cheapest non-4-bit endpoint; benchmark the host first",
+   "endpoints": [
+    {
+     "provider": "Google",
+     "tag": "google-vertex/global",
+     "quantization": "unknown",
+     "in_per_m": 0.1,
+     "out_per_m": 0.5,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Meta",
+     "tag": "meta",
+     "quantization": "unknown",
+     "in_per_m": 0.1,
+     "out_per_m": 0.5,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "Muse Ember is the smallest and most efficient model from Meta that\u2019s designed for complex reasoning execution and the work agents repeat all day: tool calls, coding agent subtasks, routing,...",
+   "priority": "medium",
+   "why": "New checkpoint in Meta's on-ladder Muse family (muse-glimmer-30b, muse-spark 1.1-1.3), but billed as the 'smallest and most efficient' Muse model, so likely near the floor rather than informative at the frontier.",
+   "first_seen": "2026-11-23",
+   "new": false
+  },
+  {
+   "model_id": "liquid/lfm-3-1.7b",
+   "name": "LiquidAI: LFM3-1.7B",
+   "lab": "liquid",
+   "created": "2026-11-06",
+   "context_length": 262144,
+   "in_per_m": 0.08,
+   "out_per_m": 0.2,
+   "est_buy_usd": 0.46,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Liquid",
+   "pin_reason": "cheapest non-4-bit endpoint; benchmark the host first",
+   "endpoints": [
+    {
+     "provider": "Liquid",
+     "tag": "liquid/fp8",
+     "quantization": "fp8",
+     "in_per_m": 0.08,
+     "out_per_m": 0.2,
+     "tools": true,
+     "status": -2
+    }
+   ],
+   "endpoint_error": null,
+   "description": "A compact 1.7B-parameter text model with a 256K-token context, post-trained for agents, tool calling, and structured outputs. It reasons before it answers. Prompts and outputs may be retained and used...",
+   "priority": "low",
+   "why": "Tiny model, likely near the floor of the ladder.",
+   "first_seen": "2026-11-07",
+   "new": false
+  },
+  {
+   "model_id": "google/gemini-omni-1.2-flash",
+   "name": "Google: Gemini Omni 1.2 Flash",
+   "lab": "google",
+   "created": "2026-11-05",
+   "context_length": 131072,
+   "in_per_m": 1.5,
+   "out_per_m": 9.0,
+   "est_buy_usd": 9.0,
+   "tools": false,
+   "reasoning_param": true,
+   "pin": "Google AI Studio",
+   "pin_reason": "lab's own endpoint",
+   "endpoints": [
+    {
+     "provider": "Google AI Studio",
+     "tag": "google-ai-studio",
+     "quantization": "unknown",
+     "in_per_m": 1.5,
+     "out_per_m": 9.0,
+     "tools": false,
+     "status": -2
+    }
+   ],
+   "endpoint_error": null,
+   "description": "Gemini Omni 1.2 Flash is Google's native multimodal video generation and editing model, the successor to Gemini Omni 1.1 Flash. It generates clips up to 15 seconds long with native...",
+   "priority": "low",
+   "why": "Omni model without tool calling, so several banks cannot be bought.",
+   "first_seen": "2026-11-07",
+   "new": false
+  },
+  {
+   "model_id": "google/gemini-omni-1.1-flash",
+   "name": "Google: Gemini Omni 1.1 Flash",
+   "lab": "google",
+   "created": "2026-11-04",
+   "context_length": 131072,
+   "in_per_m": 1.5,
+   "out_per_m": 9.0,
+   "est_buy_usd": 9.0,
+   "tools": false,
+   "reasoning_param": true,
+   "pin": "Google AI Studio",
+   "pin_reason": "lab's own endpoint",
+   "endpoints": [
+    {
+     "provider": "Google AI Studio",
+     "tag": "google-ai-studio",
+     "quantization": "unknown",
+     "in_per_m": 1.5,
+     "out_per_m": 9.0,
+     "tools": false,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "Gemini Omni 1.1 Flash is Google's native multimodal video generation and editing model, the generally available successor to Gemini Omni Flash Preview. It is suited for text-to-video, image-to-video, first and...",
+   "priority": "low",
+   "why": "Superseded by omni-1.2 the next day.",
+   "first_seen": "2026-11-07",
+   "new": false
+  },
+  {
+   "model_id": "z-ai/glm-5.3-flashx-legal",
+   "name": "Z.ai: GLM 5.3 FlashX Legal",
+   "lab": "z-ai",
+   "created": "2026-11-02",
+   "context_length": 1048576,
+   "in_per_m": 0.37,
+   "out_per_m": 1.25,
+   "est_buy_usd": 2.15,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Z.AI",
+   "pin_reason": "lab's own endpoint",
+   "endpoints": [
+    {
+     "provider": "Z.AI",
+     "tag": "z-ai/fp8",
+     "quantization": "fp8",
+     "in_per_m": 0.37,
+     "out_per_m": 1.25,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "GLM-5.3-FlashX-Legal (GLM-Legal) is Z.ai's legal-domain variant of GLM-5.3-FlashX, a native multimodal model that accepts text, image, and video input and produces text. It adds legal-domain mid-training and post-training with reinforcement...",
+   "priority": "low",
+   "why": "Legal-domain fine-tune of a flash model.",
+   "first_seen": "2026-11-07",
+   "new": false
+  },
+  {
+   "model_id": "particle-ai/particle-1",
+   "name": "Particle AI: Particle-1",
+   "lab": "particle-ai",
+   "created": "2026-10-28",
+   "context_length": 1048576,
+   "in_per_m": 0.05,
+   "out_per_m": 0.5,
+   "est_buy_usd": 0.32,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Particle AI",
+   "pin_reason": "cheapest non-4-bit endpoint; benchmark the host first",
+   "endpoints": [
+    {
+     "provider": "Particle AI",
+     "tag": "particle-ai/us",
+     "quantization": "unknown",
+     "in_per_m": 0.05,
+     "out_per_m": 0.5,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
+   "priority": "low",
+   "why": "Unknown small lab.",
+   "first_seen": "2026-11-07",
+   "new": false
+  },
+  {
+   "model_id": "openai/gpt-6.1-terra-pro",
+   "name": "OpenAI: GPT-6.1 Terra Pro",
+   "lab": "openai",
+   "created": "2026-10-26",
+   "context_length": 1050000,
+   "in_per_m": 1.0,
+   "out_per_m": 5.0,
+   "est_buy_usd": 5.92,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "OpenAI",
+   "pin_reason": "lab's own endpoint",
+   "endpoints": [
+    {
+     "provider": "OpenAI",
+     "tag": "openai/flex",
+     "quantization": "unknown",
+     "in_per_m": 0.5,
+     "out_per_m": 2.5,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Azure",
+     "tag": "azure",
+     "quantization": "unknown",
+     "in_per_m": 1.0,
+     "out_per_m": 5.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "OpenAI",
+     "tag": "openai",
+     "quantization": "unknown",
+     "in_per_m": 1.0,
+     "out_per_m": 5.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Azure",
+     "tag": "azure/us",
+     "quantization": "unknown",
+     "in_per_m": 1.1,
+     "out_per_m": 5.5,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Azure",
+     "tag": "azure/eu",
+     "quantization": "unknown",
+     "in_per_m": 1.2,
+     "out_per_m": 6.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "OpenAI",
+     "tag": "openai/fast",
+     "quantization": "unknown",
+     "in_per_m": 2.0,
+     "out_per_m": 10.0,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "GPT-6.1 Terra Pro is the same underlying model as [GPT-6.1 Terra](https://openrouter.ai/openai/gpt-6.1-terra), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. **Cost note:** pro mode spends far more...",
+   "priority": "low",
+   "why": "Pro variant; same forced-reasoning concern as sol-pro.",
+   "first_seen": "2026-11-07",
+   "new": false
+  },
+  {
+   "model_id": "elorian/glimpse",
+   "name": "Elorian: Glimpse",
+   "lab": "elorian",
+   "created": "2026-10-17",
+   "context_length": 262144,
+   "in_per_m": 0.6,
+   "out_per_m": 3.0,
+   "est_buy_usd": 3.56,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Together",
+   "pin_reason": "cheapest non-4-bit endpoint; benchmark the host first",
+   "endpoints": [
+    {
+     "provider": "Together",
+     "tag": "together",
+     "quantization": "unknown",
+     "in_per_m": 0.6,
+     "out_per_m": 3.0,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "Glimpse is a multimodal visual reasoning model from Elorian, built for visual understanding and complex visual reasoning in the physical world. It reasons directly over images and video rather than...",
+   "priority": "low",
+   "why": "Unknown lab on Together.",
+   "first_seen": "2026-11-07",
+   "new": false
+  },
+  {
+   "model_id": "prism-ml/ternary-bonsai-2-9b",
+   "name": "PrismML: Ternary Bonsai 2 9B",
+   "lab": "prism-ml",
+   "created": "2026-10-16",
+   "context_length": 262144,
+   "in_per_m": 0.08,
+   "out_per_m": 0.13,
+   "est_buy_usd": 0.45,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": null,
+   "pin_reason": "no endpoint that is not 4-bit or on the avoid list",
+   "endpoints": [
+    {
+     "provider": "Darkbloom",
+     "tag": "darkbloom/int4",
+     "quantization": "int4",
+     "in_per_m": 0.08,
+     "out_per_m": 0.13,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "Ternary Bonsai 2 9B is PrismML\u2019s compact, open-weight language model for conversational AI, reasoning, and tool use. Built on Qwen3.5, it uses ternary weights packed into 2 bits for efficient...",
+   "priority": "low",
+   "why": "Ternary-quantised 9B; no endpoint passed the host filter.",
+   "first_seen": "2026-11-07",
+   "new": false
+  },
+  {
+   "model_id": "nvidia/nemotron-3.5-super-vl",
+   "name": "NVIDIA: Nemotron 3.5 Super VL",
+   "lab": "nvidia",
+   "created": "2026-10-15",
+   "context_length": 1048576,
+   "in_per_m": 0.15,
+   "out_per_m": 0.5,
+   "est_buy_usd": 0.87,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Darkbloom",
+   "pin_reason": "cheapest non-4-bit endpoint; benchmark the host first",
+   "endpoints": [
+    {
+     "provider": "Darkbloom",
+     "tag": "darkbloom/nvfp4",
+     "quantization": "nvfp4",
+     "in_per_m": 0.06,
+     "out_per_m": 0.35,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Crusoe",
+     "tag": "crusoe/bf16",
+     "quantization": "bf16",
+     "in_per_m": 0.1,
+     "out_per_m": 0.4,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "PrimeIntellect",
+     "tag": "primeintellect/nvfp4",
+     "quantization": "nvfp4",
+     "in_per_m": 0.15,
+     "out_per_m": 0.5,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Io Net",
+     "tag": "io-net/nvfp4",
+     "quantization": "nvfp4",
+     "in_per_m": 0.15,
+     "out_per_m": 0.5,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Together",
+     "tag": "together",
+     "quantization": "unknown",
+     "in_per_m": 0.15,
+     "out_per_m": 0.5,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "DeepInfra",
+     "tag": "deepinfra/fp4",
+     "quantization": "fp4",
+     "in_per_m": 0.15,
+     "out_per_m": 0.5,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "CoreWeave",
+     "tag": "coreweave/nvfp4",
+     "quantization": "nvfp4",
+     "in_per_m": 0.15,
+     "out_per_m": 0.5,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Venice",
+     "tag": "venice/fp4",
+     "quantization": "fp4",
+     "in_per_m": 0.2,
+     "out_per_m": 0.5,
+     "tools": true,
+     "status": -2
+    },
+    {
+     "provider": "BaseTen",
+     "tag": "baseten/fp4",
+     "quantization": "fp4",
+     "in_per_m": 0.2,
+     "out_per_m": 0.5,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Nebius",
+     "tag": "nebius/bf16",
+     "quantization": "bf16",
+     "in_per_m": 0.3,
+     "out_per_m": 0.9,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "NVIDIA Nemotron 3.5 Super VL is an open multimodal mixture-of-experts model from NVIDIA, with 12B active parameters out of 120B total. It takes text, images, documents, GUI screenshots, and video...",
+   "priority": "low",
+   "why": "Vision-language variant on an unvetted host.",
+   "first_seen": "2026-11-07",
+   "new": false
+  },
+  {
+   "model_id": "liquid/lfm-2.5-24b-a2b",
+   "name": "LiquidAI: LFM2.5-24B-A2B",
+   "lab": "liquid",
+   "created": "2026-10-13",
+   "context_length": 128000,
+   "in_per_m": 0.05,
+   "out_per_m": 0.7,
+   "est_buy_usd": 0.33,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Liquid",
+   "pin_reason": "cheapest non-4-bit endpoint; benchmark the host first",
+   "endpoints": [
+    {
+     "provider": "Liquid",
+     "tag": "liquid/fp8",
+     "quantization": "fp8",
+     "in_per_m": 0.05,
+     "out_per_m": 0.7,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "LFM2.5-24B-A2B is a mixture-of-experts reasoning model from Liquid AI with 24B total and 2.45B active parameters. It always reasons before answering and is built for agents that call tools. Liquid...",
+   "priority": "low",
+   "why": "Small active-parameter MoE, likely near the floor.",
+   "first_seen": "2026-11-07",
+   "new": false
+  },
+  {
+   "model_id": "scaledown/summarize",
+   "name": "ScaleDown: Summarize",
+   "lab": "scaledown",
+   "created": "2026-10-13",
+   "context_length": 1000000,
+   "in_per_m": 0.04,
+   "out_per_m": 0.0,
+   "est_buy_usd": 0.22,
+   "tools": false,
+   "reasoning_param": false,
+   "pin": "ScaleDown",
+   "pin_reason": "cheapest non-4-bit endpoint; benchmark the host first",
+   "endpoints": [
+    {
+     "provider": "ScaleDown",
+     "tag": "scaledown",
+     "quantization": "unknown",
+     "in_per_m": 0.04,
+     "out_per_m": 0.0,
+     "tools": false,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "Summarize is an abstractive summarization model from ScaleDown. It condenses long text and documents into a fluent, faithful rewrite rather than lifting sentences from the source, and is suited for...",
+   "priority": "low",
+   "why": "Single-purpose summariser, not a general model.",
+   "first_seen": "2026-11-07",
+   "new": false
+  },
+  {
+   "model_id": "scaledown/extract",
+   "name": "ScaleDown: Extract",
+   "lab": "scaledown",
+   "created": "2026-10-13",
+   "context_length": 1000000,
+   "in_per_m": 0.04,
+   "out_per_m": 0.0,
+   "est_buy_usd": 0.22,
+   "tools": false,
+   "reasoning_param": false,
+   "pin": "ScaleDown",
+   "pin_reason": "cheapest non-4-bit endpoint; benchmark the host first",
+   "endpoints": [
+    {
+     "provider": "ScaleDown",
+     "tag": "scaledown",
+     "quantization": "unknown",
+     "in_per_m": 0.04,
+     "out_per_m": 0.0,
+     "tools": false,
+     "status": -2
+    }
+   ],
+   "endpoint_error": null,
+   "description": "Extract is a description-driven entity extraction model from ScaleDown. Instead of a fixed set of entity types, callers describe the fields they want in plain English through `provider.options.scaledown.entities`, and the...",
+   "priority": "low",
+   "why": "Single-purpose extractor, not a general model.",
+   "first_seen": "2026-11-07",
+   "new": false
+  },
+  {
+   "model_id": "google/gemini-nano-banana-2.1",
+   "name": "Google: Nano Banana 2.1",
+   "lab": "google",
+   "created": "2026-10-06",
+   "context_length": 65536,
+   "in_per_m": 1.5,
+   "out_per_m": 7.5,
+   "est_buy_usd": 8.89,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Google AI Studio",
+   "pin_reason": "lab's own endpoint",
+   "endpoints": [
+    {
+     "provider": "Google AI Studio",
+     "tag": "google-ai-studio",
+     "quantization": "unknown",
+     "in_per_m": 1.5,
+     "out_per_m": 7.5,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "Nano Banana 2.1 (Gemini Nano Banana 2.1) is Google's image generation and editing model on the Flash tier, succeeding Nano Banana 2 and Nano Banana Pro. It improves product recontextualization,...",
+   "priority": "low",
+   "why": "Image-generation model.",
+   "first_seen": "2026-11-07",
+   "new": false
+  },
+  {
+   "model_id": "mistralai/mistral-large-4-0",
+   "name": "Mistral: Mistral Large 4",
+   "lab": "mistralai",
+   "created": "2026-10-06",
+   "context_length": 1048576,
+   "in_per_m": 0.7,
+   "out_per_m": 2.1,
+   "est_buy_usd": 4.04,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Mistral",
+   "pin_reason": "lab's own endpoint",
+   "endpoints": [
+    {
+     "provider": "Mistral",
+     "tag": "mistral/zdr",
+     "quantization": "unknown",
+     "in_per_m": 0.7,
+     "out_per_m": 2.1,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Mistral",
+     "tag": "mistral/eu",
+     "quantization": "unknown",
+     "in_per_m": 0.77,
+     "out_per_m": 2.31,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "Mistral Large 4 is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offers a 1M-token context window with up...",
+   "priority": "high",
+   "why": "New Mistral flagship on the lab endpoint with tool calling; about $4 to buy.",
+   "first_seen": "2026-11-07",
+   "new": false
+  },
+  {
+   "model_id": "inclusionai/ling-3.1-flash",
+   "name": "inclusionAI: Ling 3.1 Flash",
+   "lab": "inclusionai",
+   "created": "2026-10-02",
+   "context_length": 1000000,
+   "in_per_m": 0.045,
+   "out_per_m": 0.135,
+   "est_buy_usd": 0.26,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Novita",
+   "pin_reason": "known-good host",
+   "endpoints": [
+    {
+     "provider": "Novita",
+     "tag": "novita",
+     "quantization": "unknown",
+     "in_per_m": 0.045,
+     "out_per_m": 0.135,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "DeepInfra",
+     "tag": "deepinfra/fp4",
+     "quantization": "fp4",
+     "in_per_m": 0.075,
+     "out_per_m": 0.225,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "Ling 3.1 Flash is a hybrid reasoning mixture-of-experts model from inclusionAI, with 25B active parameters out of 560B total.",
+   "priority": "low",
+   "why": "Small flash model on Novita.",
+   "first_seen": "2026-11-07",
+   "new": false
+  },
+  {
+   "model_id": "openai/gpt-6.1-sol-pro",
+   "name": "OpenAI: GPT-6.1 Sol Pro",
+   "lab": "openai",
+   "created": "2026-09-29",
+   "context_length": 1050000,
+   "in_per_m": 2.0,
+   "out_per_m": 10.0,
+   "est_buy_usd": 11.85,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "OpenAI",
+   "pin_reason": "lab's own endpoint",
+   "endpoints": [
+    {
+     "provider": "OpenAI",
+     "tag": "openai/flex",
+     "quantization": "unknown",
+     "in_per_m": 1.0,
+     "out_per_m": 5.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Azure",
+     "tag": "azure",
+     "quantization": "unknown",
+     "in_per_m": 2.0,
+     "out_per_m": 10.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "OpenAI",
+     "tag": "openai",
+     "quantization": "unknown",
+     "in_per_m": 2.0,
+     "out_per_m": 10.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Azure",
+     "tag": "azure/eu",
+     "quantization": "unknown",
+     "in_per_m": 2.2,
+     "out_per_m": 11.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Azure",
+     "tag": "azure/us",
+     "quantization": "unknown",
+     "in_per_m": 2.2,
+     "out_per_m": 11.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "OpenAI",
+     "tag": "openai/fast",
+     "quantization": "unknown",
+     "in_per_m": 4.0,
+     "out_per_m": 20.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "OpenAI",
+     "tag": "openai/ultrafast",
+     "quantization": "unknown",
+     "in_per_m": 12.0,
+     "out_per_m": 60.0,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "GPT-6.1 Sol Pro is the same underlying model as [GPT-6.1 Sol](https://openrouter.ai/openai/gpt-6.1-sol), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. **Cost note:** pro mode spends far more...",
+   "priority": "low",
+   "why": "Pro variants usually force long reasoning, so a clean no-CoT probe is unlikely.",
+   "first_seen": "2026-11-07",
+   "new": false
+  },
+  {
+   "model_id": "perceptron/perceptron-mk1.5",
+   "name": "Perceptron: Perceptron Mk1.5",
+   "lab": "perceptron",
+   "created": "2026-09-25",
+   "context_length": 36864,
+   "in_per_m": 0.15,
+   "out_per_m": 1.5,
+   "est_buy_usd": 0.94,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Perceptron",
+   "pin_reason": "cheapest non-4-bit endpoint; benchmark the host first",
+   "endpoints": [
+    {
+     "provider": "Perceptron",
+     "tag": "perceptron",
+     "quantization": "unknown",
+     "in_per_m": 0.15,
+     "out_per_m": 1.5,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "Perceptron Mk1.5 is Perceptron's embodied reasoning model for physical agents. It accepts text, image, video, and audio input, and answers with text plus optional structured annotations: points, boxes, polygons, tracks,...",
+   "priority": "low",
+   "why": "Perception-focused model.",
+   "first_seen": "2026-11-07",
+   "new": false
+  },
+  {
+   "model_id": "fireworks/ember-1",
+   "name": "Fireworks: Ember-1",
+   "lab": "fireworks",
+   "created": "2026-09-24",
+   "context_length": 1048576,
+   "in_per_m": 3.0,
+   "out_per_m": 15.0,
+   "est_buy_usd": 17.77,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Fireworks",
+   "pin_reason": "known-good host",
+   "endpoints": [
+    {
+     "provider": "Fireworks",
+     "tag": "fireworks",
+     "quantization": "unknown",
+     "in_per_m": 3.0,
+     "out_per_m": 15.0,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "Ember-1 is a specialized reasoning model from Fireworks Research, built on [Kimi K3](https://openrouter.ai/moonshotai/kimi-k3). It is designed to make every token go further: it produces shorter reasoning traces, using roughly 40%...",
+   "priority": "medium",
+   "why": "Fireworks first-party model; pricey for an unknown quantity.",
+   "first_seen": "2026-11-07",
+   "new": false
+  },
+  {
+   "model_id": "z-ai/glm-5.3-prime",
+   "name": "Z.ai: GLM 5.3 Prime",
+   "lab": "z-ai",
+   "created": "2026-09-23",
+   "context_length": 1000000,
+   "in_per_m": 2.8,
+   "out_per_m": 8.8,
+   "est_buy_usd": 16.2,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Alibaba",
+   "pin_reason": "cheapest non-4-bit endpoint; benchmark the host first",
+   "endpoints": [
+    {
+     "provider": "Alibaba",
+     "tag": "alibaba",
+     "quantization": "unknown",
+     "in_per_m": 2.8,
+     "out_per_m": 8.8,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "GLM-5.3-Prime is the high-speed variant of Z.ai's GLM-5.3, inheriting its full capabilities while delivering 1.5\u20132\u00d7 the output throughput through inference acceleration. It supports text input and output with a 1M-token...",
+   "priority": "high",
+   "why": "New GLM flagship; note the suggested pin is Alibaba, not Z.AI, so check the endpoint list.",
+   "first_seen": "2026-11-07",
+   "new": false
+  },
+  {
+   "model_id": "qwen/qwen3.8-max-prime",
+   "name": "Qwen: Qwen3.8 Max Prime",
+   "lab": "qwen",
+   "created": "2026-09-23",
+   "context_length": 1000000,
+   "in_per_m": 4.0,
+   "out_per_m": 12.0,
+   "est_buy_usd": 23.1,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Alibaba",
+   "pin_reason": "lab's own endpoint",
+   "endpoints": [
+    {
+     "provider": "Alibaba",
+     "tag": "alibaba",
+     "quantization": "unknown",
+     "in_per_m": 4.0,
+     "out_per_m": 12.0,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "Qwen3.8 Max Prime is a higher-throughput variant of Qwen3.8 Max from Alibaba's Qwen team, served as a separate SKU at a higher price point. It accepts text, image, and video...",
+   "priority": "medium",
+   "why": "Qwen flagship, but the estimated buy is above the per-request cap.",
+   "first_seen": "2026-11-07",
+   "new": false
+  }
+ ]
+}
