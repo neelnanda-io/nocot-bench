@@ -1,45 +1,103 @@
 {
- "scanned_utc": "2026-12-07T09:08:02+00:00",
- "window_start_utc": "2026-11-28T09:08:34+00:00",
- "openrouter_balance_usd": 215.26,
- "n_catalogue": 428,
+ "scanned_utc": "2026-12-14T09:07:57+00:00",
+ "window_start_utc": "2026-12-05T09:08:02+00:00",
+ "openrouter_balance_usd": 500.09,
+ "n_catalogue": 434,
  "skipped": {
-  "known": 179,
-  "seen": 32,
-  "old": 106,
-  "variant": 107,
+  "known": 177,
+  "seen": 35,
+  "old": 102,
+  "variant": 118,
   "not_text": 0
  },
  "candidates": [
   {
-   "model_id": "stealth/tinsel-alpha",
-   "name": "Tinsel Alpha",
-   "lab": "stealth",
-   "created": "2026-12-04",
-   "context_length": 1048576,
-   "in_per_m": 0.0,
-   "out_per_m": 0.0,
-   "est_buy_usd": 0.0,
+   "model_id": "openai/gpt-6.3-astra",
+   "name": "OpenAI: GPT-6.3 Astra",
+   "lab": "openai",
+   "created": "2026-12-11",
+   "context_length": 1050000,
+   "in_per_m": 8.0,
+   "out_per_m": 40.0,
+   "est_buy_usd": 47.4,
    "tools": true,
    "reasoning_param": true,
-   "pin": "Stealth",
-   "pin_reason": "cheapest non-4-bit endpoint; benchmark the host first",
+   "pin": "OpenAI",
+   "pin_reason": "lab's own endpoint",
    "endpoints": [
     {
-     "provider": "Stealth",
-     "tag": "stealth",
+     "provider": "Amazon Bedrock",
+     "tag": "amazon-bedrock/global",
      "quantization": "unknown",
-     "in_per_m": 0.0,
-     "out_per_m": 0.0,
+     "in_per_m": 8.0,
+     "out_per_m": 40.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "OpenAI",
+     "tag": "openai",
+     "quantization": "unknown",
+     "in_per_m": 8.0,
+     "out_per_m": 40.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "OpenAI",
+     "tag": "openai/fast",
+     "quantization": "unknown",
+     "in_per_m": 16.0,
+     "out_per_m": 80.0,
      "tools": true,
      "status": 0
     }
    ],
    "endpoint_error": null,
-   "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,...",
+   "description": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professional work,...",
+   "priority": "high",
+   "why": "New flagship checkpoint in OpenAI's Astra family (gpt-6-astra already sealed on the ladder), with tool calling and the lab's own endpoint pin.",
+   "first_seen": "2026-12-14",
+   "new": true
+  },
+  {
+   "model_id": "google/gemini-nano-banana-3",
+   "name": "Google: Nano Banana 3",
+   "lab": "google",
+   "created": "2026-12-08",
+   "context_length": 131072,
+   "in_per_m": 1.5,
+   "out_per_m": 7.5,
+   "est_buy_usd": 8.89,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Google",
+   "pin_reason": "lab's own endpoint",
+   "endpoints": [
+    {
+     "provider": "Google",
+     "tag": "google-vertex/global",
+     "quantization": "unknown",
+     "in_per_m": 1.5,
+     "out_per_m": 7.5,
+     "tools": false,
+     "status": 0
+    },
+    {
+     "provider": "Google AI Studio",
+     "tag": "google-ai-studio",
+     "quantization": "unknown",
+     "in_per_m": 1.5,
+     "out_per_m": 7.5,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional text....",
    "priority": "low",
-   "why": "Small single-purpose coding/tool-use model from an unidentified stealth lab; free but narrow in scope, not a general-reasoning release.",
-   "first_seen": "2026-12-07",
+   "why": "Image generation/editing model (Nano Banana line), not a text-reasoning release; prior Nano Banana versions were rated low for the same reason.",
+   "first_seen": "2026-12-14",
    "new": true
   },
   {
@@ -71,7 +129,7 @@
    "priority": "high",
    "why": "New MiniMax flagship checkpoint (minimax-m3/m2.5/m2.7 already sealed on the ladder) with tool calling and a usable lab-endpoint pin.",
    "first_seen": "2026-12-07",
-   "new": true
+   "new": false
   },
   {
    "model_id": "amazon/ergo-1.0",
@@ -219,7 +277,7 @@
    "priority": "high",
    "why": "New open-weight flagship-scale MoE (1.1T/55B active) from Amazon, whose nova-pro-v1 is already on the ladder, with tool calling and an own-endpoint pin.",
    "first_seen": "2026-12-07",
-   "new": true
+   "new": false
   },
   {
    "model_id": "stepfun/step-5",
@@ -259,7 +317,7 @@
    "priority": "medium",
    "why": "StepFun has no prior ladder entry; a serious-looking 600B/27B-active flagship but on an unvetted Together pin that needs benchmarking before trust.",
    "first_seen": "2026-12-07",
-   "new": true
+   "new": false
   },
   {
    "model_id": "inclusionai/lingsante-3.1-air-vl",

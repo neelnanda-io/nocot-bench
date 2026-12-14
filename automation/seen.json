@@ -1,5 +1,5 @@
 {
- "last_scan_utc": "2026-12-07T09:08:02+00:00",
+ "last_scan_utc": "2026-12-14T09:07:57+00:00",
  "seen": {
   "amazon/ergo-1.0": "2026-12-01",
   "anthropic/claude-fable-5.2": "2026-11-09",
@@ -10,6 +10,7 @@
   "google/gemini-4-hydrogen": "2026-11-12",
   "google/gemini-4-neon": "2026-11-18",
   "google/gemini-nano-banana-2.1": "2026-10-06",
+  "google/gemini-nano-banana-3": "2026-12-08",
   "google/gemini-omni-1.1-flash": "2026-11-04",
   "google/gemini-omni-1.2-flash": "2026-11-05",
   "inclusionai/ling-3.1-flash": "2026-10-02",
@@ -31,6 +32,7 @@
   "openai/gpt-6.2-astra-pro": "2026-11-17",
   "openai/gpt-6.2-sol": "2026-11-17",
   "openai/gpt-6.2-sol-pro": "2026-11-17",
+  "openai/gpt-6.3-astra": "2026-12-11",
   "particle-ai/particle-1": "2026-10-28",
   "perceptron/perceptron-mk1.5": "2026-09-25",
   "prism-ml/ternary-bonsai-2-9b": "2026-10-16",
