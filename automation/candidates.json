@@ -1,16 +1,889 @@
 {
- "scanned_utc": "2026-12-14T09:07:57+00:00",
- "window_start_utc": "2026-12-05T09:08:02+00:00",
- "openrouter_balance_usd": 500.09,
- "n_catalogue": 434,
+ "scanned_utc": "2026-12-21T09:07:58+00:00",
+ "window_start_utc": "2026-12-12T09:07:57+00:00",
+ "openrouter_balance_usd": 472.57,
+ "n_catalogue": 449,
  "skipped": {
-  "known": 177,
-  "seen": 35,
-  "old": 102,
-  "variant": 118,
+  "known": 176,
+  "seen": 36,
+  "old": 100,
+  "variant": 128,
   "not_text": 0
  },
  "candidates": [
+  {
+   "model_id": "prime-intellect/intellect-4",
+   "name": "Prime Intellect: INTELLECT-4",
+   "lab": "prime-intellect",
+   "created": "2026-12-19",
+   "context_length": 1048576,
+   "in_per_m": 0.1,
+   "out_per_m": 0.4,
+   "est_buy_usd": 0.58,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "PrimeIntellect",
+   "pin_reason": "cheapest non-4-bit endpoint; benchmark the host first",
+   "endpoints": [
+    {
+     "provider": "PrimeIntellect",
+     "tag": "primeintellect/mxfp8",
+     "quantization": "mxfp8",
+     "in_per_m": 0.1,
+     "out_per_m": 0.4,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recursive language model: it acts by writing...",
+   "priority": "medium",
+   "why": "New lab (Prime Intellect) not yet on the ladder; a 284B/13B-active agentic post-train of DeepSeek-V4-Flash-Base, but only one endpoint (PrimeIntellect mxfp8) with nothing to benchmark it against.",
+   "first_seen": "2026-12-21",
+   "new": true
+  },
+  {
+   "model_id": "meta/muse-glimmer-1.5",
+   "name": "Meta: Muse Glimmer 1.5",
+   "lab": "meta",
+   "created": "2026-12-18",
+   "context_length": 1048576,
+   "in_per_m": 0.3,
+   "out_per_m": 1.2,
+   "est_buy_usd": 1.75,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Inworld",
+   "pin_reason": "cheapest non-4-bit endpoint; benchmark the host first",
+   "endpoints": [
+    {
+     "provider": "Io Net",
+     "tag": "io-net/fp4",
+     "quantization": "fp4",
+     "in_per_m": 0.3,
+     "out_per_m": 1.2,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "DeepInfra",
+     "tag": "deepinfra/fp4",
+     "quantization": "fp4",
+     "in_per_m": 0.3,
+     "out_per_m": 1.2,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Inworld",
+     "tag": "inworld",
+     "quantization": "unknown",
+     "in_per_m": 0.3,
+     "out_per_m": 1.2,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "Muse Glimmer 1.5 is a 30B dense, open-weight multimodal model from Meta Superintelligence Labs, built for agentic and coding workflows that run locally on a single consumer GPU. Compared with...",
+   "priority": "high",
+   "why": "New checkpoint in Meta's on-ladder Muse family (muse-glimmer-30b already sealed), with tool calling and a usable non-4-bit Inworld pin.",
+   "first_seen": "2026-12-21",
+   "new": true
+  },
+  {
+   "model_id": "google/gemini-helium",
+   "name": "Google: Gemini Helium",
+   "lab": "google",
+   "created": "2026-12-18",
+   "context_length": 1048576,
+   "in_per_m": 1.5,
+   "out_per_m": 7.5,
+   "est_buy_usd": 8.89,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Google AI Studio",
+   "pin_reason": "lab's own endpoint",
+   "endpoints": [
+    {
+     "provider": "Google AI Studio",
+     "tag": "google-ai-studio/flex",
+     "quantization": "unknown",
+     "in_per_m": 0.75,
+     "out_per_m": 3.75,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Google",
+     "tag": "google-vertex/global",
+     "quantization": "unknown",
+     "in_per_m": 1.5,
+     "out_per_m": 7.5,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Google AI Studio",
+     "tag": "google-ai-studio",
+     "quantization": "unknown",
+     "in_per_m": 1.5,
+     "out_per_m": 7.5,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Google",
+     "tag": "google-vertex/global/priority",
+     "quantization": "unknown",
+     "in_per_m": 2.7,
+     "out_per_m": 13.5,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Google AI Studio",
+     "tag": "google-ai-studio/priority",
+     "quantization": "unknown",
+     "in_per_m": 2.7,
+     "out_per_m": 13.5,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "Gemini Helium is Google\u2019s successor to Gemini Hydrogen. It accepts text, images, audio, PDFs and video and generates text. It supports reasoning, function calling, JSON Schema outputs and Google Search.",
+   "priority": "high",
+   "why": "New flagship-generation Gemini release from Google (a frontier lab already on the ladder), with tool calling, reasoning and the lab's own endpoint pin.",
+   "first_seen": "2026-12-21",
+   "new": true
+  },
+  {
+   "model_id": "mistralai/mistral-5-flash",
+   "name": "Mistral: Mistral 5 Flash",
+   "lab": "mistralai",
+   "created": "2026-12-17",
+   "context_length": 1048576,
+   "in_per_m": 0.105,
+   "out_per_m": 0.3,
+   "est_buy_usd": 0.61,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Mistral",
+   "pin_reason": "lab's own endpoint",
+   "endpoints": [
+    {
+     "provider": "Mistral",
+     "tag": "mistral/zdr",
+     "quantization": "unknown",
+     "in_per_m": 0.105,
+     "out_per_m": 0.3,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offers a 1M-token context window...",
+   "priority": "high",
+   "why": "First Mistral 5-generation release (Mistral AI is a frontier lab already on the ladder via older Mistral checkpoints), with tool calling and the lab's own endpoint pin.",
+   "first_seen": "2026-12-21",
+   "new": true
+  },
+  {
+   "model_id": "mistralai/mistral-5-nano",
+   "name": "Mistral: Mistral 5 Nano",
+   "lab": "mistralai",
+   "created": "2026-12-17",
+   "context_length": 1048576,
+   "in_per_m": 0.0525,
+   "out_per_m": 0.15,
+   "est_buy_usd": 0.3,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Mistral",
+   "pin_reason": "lab's own endpoint",
+   "endpoints": [
+    {
+     "provider": "Mistral",
+     "tag": "mistral/zdr",
+     "quantization": "unknown",
+     "in_per_m": 0.0525,
+     "out_per_m": 0.15,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads in latency-sensitive scenarios. It offers a...",
+   "priority": "low",
+   "why": "The nano/smallest-tier SKU of the same Mistral 5 launch as mistral-5-flash, priced and named for latency-sensitive use, likely too small to be informative near the floor.",
+   "first_seen": "2026-12-21",
+   "new": true
+  },
+  {
+   "model_id": "nex-agi/nex-ic",
+   "name": "Nex AGI: Nex-IC",
+   "lab": "nex-agi",
+   "created": "2026-12-17",
+   "context_length": 262144,
+   "in_per_m": 0.6,
+   "out_per_m": 2.4,
+   "est_buy_usd": 3.51,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Nex AGI",
+   "pin_reason": "cheapest non-4-bit endpoint; benchmark the host first",
+   "endpoints": [
+    {
+     "provider": "Nex AGI",
+     "tag": "nex-agi/fp8",
+     "quantization": "fp8",
+     "in_per_m": 0.6,
+     "out_per_m": 2.4,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "Nex-IC is a multimodal agentic model from Nex-AGI, built on [DeepSeek-V4.1-Flash-1017](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017) for the semiconductor industry. Engineered to drive circuit simulators and EDA tools in long-horizon workflows, it supports analog circuit...",
+   "priority": "low",
+   "why": "Single-purpose EDA/semiconductor model (circuit simulators, analog design) from an unlisted lab, not a general-reasoning release.",
+   "first_seen": "2026-12-21",
+   "new": true
+  },
+  {
+   "model_id": "google/lyria-4",
+   "name": "Google: Lyria 4",
+   "lab": "google",
+   "created": "2026-12-15",
+   "context_length": 1048576,
+   "in_per_m": 0.0,
+   "out_per_m": 0.0,
+   "est_buy_usd": 0.0,
+   "tools": false,
+   "reasoning_param": false,
+   "pin": "Google AI Studio",
+   "pin_reason": "lab's own endpoint",
+   "endpoints": [
+    {
+     "provider": "Google AI Studio",
+     "tag": "google-ai-studio",
+     "quantization": "unknown",
+     "in_per_m": 0.0,
+     "out_per_m": 0.0,
+     "tools": false,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "Full-length songs are priced at $0.10 per song. Lyria 4 is Google's music generation model, available through the Gemini API. Generate full-length songs (45 seconds to 5 minutes) in 48...",
+   "priority": "low",
+   "why": "Music generation model, not a text-reasoning release and has no tool calling.",
+   "first_seen": "2026-12-21",
+   "new": true
+  },
+  {
+   "model_id": "juice/juice-1",
+   "name": "MagicPath: Juice 1",
+   "lab": "juice",
+   "created": "2026-12-15",
+   "context_length": 32000,
+   "in_per_m": 3.2,
+   "out_per_m": 17.6,
+   "est_buy_usd": 19.08,
+   "tools": false,
+   "reasoning_param": false,
+   "pin": "Juice",
+   "pin_reason": "cheapest non-4-bit endpoint; benchmark the host first",
+   "endpoints": [
+    {
+     "provider": "Juice",
+     "tag": "juice",
+     "quantization": "unknown",
+     "in_per_m": 3.2,
+     "out_per_m": 17.6,
+     "tools": false,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "Juice 1 is a design model from MagicPath. Given a prompt describing a page, and optionally up to four reference images such as screenshots or logos, it returns one complete...",
+   "priority": "low",
+   "why": "Single-purpose web/design-page generation model from an unlisted lab; no tool calling, not a general model.",
+   "first_seen": "2026-12-21",
+   "new": true
+  },
+  {
+   "model_id": "deepseek/deepseek-v4.1-flash-1214",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+   "lab": "deepseek",
+   "created": "2026-12-14",
+   "context_length": 1048576,
+   "in_per_m": 0.034,
+   "out_per_m": 0.6,
+   "est_buy_usd": 0.23,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Fireworks",
+   "pin_reason": "known-good host",
+   "endpoints": [
+    {
+     "provider": "Relace",
+     "tag": "relace/prime",
+     "quantization": "unknown",
+     "in_per_m": 0.02,
+     "out_per_m": 0.1,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Inferact vLLM",
+     "tag": "inferact-vllm/openrouter",
+     "quantization": "unknown",
+     "in_per_m": 0.034,
+     "out_per_m": 0.6,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "ModelRun",
+     "tag": "modelrun/fp4",
+     "quantization": "fp4",
+     "in_per_m": 0.035,
+     "out_per_m": 0.22,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "DekaLLM",
+     "tag": "dekallm",
+     "quantization": "unknown",
+     "in_per_m": 0.036,
+     "out_per_m": 0.3,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Wafer",
+     "tag": "wafer/us",
+     "quantization": "mxfp4",
+     "in_per_m": 0.036,
+     "out_per_m": 0.35,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Fireworks",
+     "tag": "fireworks/spot/flex",
+     "quantization": "unknown",
+     "in_per_m": 0.0375,
+     "out_per_m": 0.3,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Pearl Research",
+     "tag": "pearl-research/fp4",
+     "quantization": "fp4",
+     "in_per_m": 0.05,
+     "out_per_m": 0.3,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Particle AI",
+     "tag": "particle-ai/us",
+     "quantization": "fp8",
+     "in_per_m": 0.0575,
+     "out_per_m": 0.765,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Together",
+     "tag": "together/spot",
+     "quantization": "unknown",
+     "in_per_m": 0.06,
+     "out_per_m": 0.24,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Wafer",
+     "tag": "wafer/mxfp4",
+     "quantization": "mxfp4",
+     "in_per_m": 0.066,
+     "out_per_m": 0.5,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Hyperbolic",
+     "tag": "hyperbolic/fp4",
+     "quantization": "fp4",
+     "in_per_m": 0.07,
+     "out_per_m": 0.28,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Doubleword",
+     "tag": "doubleword/fp8/us",
+     "quantization": "fp8",
+     "in_per_m": 0.07,
+     "out_per_m": 0.32,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Doubleword",
+     "tag": "doubleword/fp8",
+     "quantization": "fp8",
+     "in_per_m": 0.07,
+     "out_per_m": 0.32,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Featherless",
+     "tag": "featherless/fp8",
+     "quantization": "fp8",
+     "in_per_m": 0.07,
+     "out_per_m": 0.42,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "SiliconFlow",
+     "tag": "siliconflow/fp8",
+     "quantization": "fp8",
+     "in_per_m": 0.075,
+     "out_per_m": 0.3,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Fireworks",
+     "tag": "fireworks/spot",
+     "quantization": "unknown",
+     "in_per_m": 0.075,
+     "out_per_m": 0.3,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "StepFun",
+     "tag": "stepfun/fp8",
+     "quantization": "fp8",
+     "in_per_m": 0.075,
+     "out_per_m": 0.3,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Cloudflare",
+     "tag": "cloudflare",
+     "quantization": "unknown",
+     "in_per_m": 0.075,
+     "out_per_m": 0.3,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Fireworks",
+     "tag": "fireworks/flex",
+     "quantization": "unknown",
+     "in_per_m": 0.075,
+     "out_per_m": 0.6,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Sail Research",
+     "tag": "sail-research/fp4",
+     "quantization": "fp4",
+     "in_per_m": 0.09,
+     "out_per_m": 0.24,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Sail Research",
+     "tag": "sail-research/fp4/us",
+     "quantization": "fp4",
+     "in_per_m": 0.09,
+     "out_per_m": 0.3,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Morph",
+     "tag": "morph/fp8",
+     "quantization": "fp8",
+     "in_per_m": 0.09,
+     "out_per_m": 0.382,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Fireworks",
+     "tag": "fireworks/us/spot",
+     "quantization": "unknown",
+     "in_per_m": 0.0938,
+     "out_per_m": 0.375,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "DeepInfra",
+     "tag": "deepinfra/fp8",
+     "quantization": "fp8",
+     "in_per_m": 0.098,
+     "out_per_m": 0.294,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Tenstorrent",
+     "tag": "tenstorrent/fp8",
+     "quantization": "fp8",
+     "in_per_m": 0.1,
+     "out_per_m": 0.3,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Relace",
+     "tag": "relace",
+     "quantization": "unknown",
+     "in_per_m": 0.1,
+     "out_per_m": 0.4,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Cohere",
+     "tag": "cohere/fp8",
+     "quantization": "fp8",
+     "in_per_m": 0.1,
+     "out_per_m": 0.5,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Makora",
+     "tag": "makora/fp8",
+     "quantization": "fp8",
+     "in_per_m": 0.1,
+     "out_per_m": 0.6,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Perplexity",
+     "tag": "perplexity",
+     "quantization": "unknown",
+     "in_per_m": 0.105,
+     "out_per_m": 0.42,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Anyscale",
+     "tag": "anyscale",
+     "quantization": "unknown",
+     "in_per_m": 0.108,
+     "out_per_m": 0.432,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Ionstream",
+     "tag": "ionstream",
+     "quantization": "unknown",
+     "in_per_m": 0.11,
+     "out_per_m": 0.7,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Venice",
+     "tag": "venice/fp8",
+     "quantization": "fp8",
+     "in_per_m": 0.1125,
+     "out_per_m": 0.45,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "StreamLake",
+     "tag": "streamlake/fp8",
+     "quantization": "fp8",
+     "in_per_m": 0.12,
+     "out_per_m": 0.48,
+     "tools": false,
+     "status": 0
+    },
+    {
+     "provider": "River",
+     "tag": "river",
+     "quantization": "unknown",
+     "in_per_m": 0.12,
+     "out_per_m": 0.48,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "PrimeIntellect",
+     "tag": "primeintellect",
+     "quantization": "unknown",
+     "in_per_m": 0.12,
+     "out_per_m": 0.48,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Modal",
+     "tag": "modal",
+     "quantization": "unknown",
+     "in_per_m": 0.125,
+     "out_per_m": 0.5,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "InferenceNet",
+     "tag": "inference-net/fp8/us",
+     "quantization": "fp8",
+     "in_per_m": 0.14,
+     "out_per_m": 0.22,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "InferenceNet",
+     "tag": "inference-net/fp8",
+     "quantization": "fp8",
+     "in_per_m": 0.14,
+     "out_per_m": 0.22,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Inceptron",
+     "tag": "inceptron/fp4",
+     "quantization": "fp4",
+     "in_per_m": 0.15,
+     "out_per_m": 0.5,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "DigitalOcean",
+     "tag": "digitalocean",
+     "quantization": "unknown",
+     "in_per_m": 0.15,
+     "out_per_m": 0.6,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Reka",
+     "tag": "reka",
+     "quantization": "unknown",
+     "in_per_m": 0.15,
+     "out_per_m": 0.6,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "CoreWeave",
+     "tag": "coreweave/fp8",
+     "quantization": "fp8",
+     "in_per_m": 0.15,
+     "out_per_m": 0.6,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Fireworks",
+     "tag": "fireworks",
+     "quantization": "unknown",
+     "in_per_m": 0.15,
+     "out_per_m": 0.6,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Pareto Inference",
+     "tag": "pareto-inference/fp8",
+     "quantization": "fp8",
+     "in_per_m": 0.15,
+     "out_per_m": 0.6,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Parasail",
+     "tag": "parasail/fp8",
+     "quantization": "fp8",
+     "in_per_m": 0.15,
+     "out_per_m": 0.6,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Fireworks",
+     "tag": "fireworks/us",
+     "quantization": "unknown",
+     "in_per_m": 0.1875,
+     "out_per_m": 0.75,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Crusoe",
+     "tag": "crusoe/fp8",
+     "quantization": "fp8",
+     "in_per_m": 0.2117,
+     "out_per_m": 0.876,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Together",
+     "tag": "together",
+     "quantization": "unknown",
+     "in_per_m": 0.24,
+     "out_per_m": 0.96,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "BaseTen",
+     "tag": "baseten/us",
+     "quantization": "unknown",
+     "in_per_m": 0.25,
+     "out_per_m": 1.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "BaseTen",
+     "tag": "baseten",
+     "quantization": "unknown",
+     "in_per_m": 0.25,
+     "out_per_m": 1.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Modal",
+     "tag": "modal/fast",
+     "quantization": "unknown",
+     "in_per_m": 0.25,
+     "out_per_m": 1.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "InferenceNet",
+     "tag": "inference-net/us/fast",
+     "quantization": "fp8",
+     "in_per_m": 0.28,
+     "out_per_m": 1.1,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "InferenceNet",
+     "tag": "inference-net/fast",
+     "quantization": "fp8",
+     "in_per_m": 0.28,
+     "out_per_m": 1.1,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Together",
+     "tag": "together/us",
+     "quantization": "unknown",
+     "in_per_m": 0.3,
+     "out_per_m": 1.2,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Inworld",
+     "tag": "inworld",
+     "quantization": "unknown",
+     "in_per_m": 0.3,
+     "out_per_m": 1.2,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Alibaba",
+     "tag": "alibaba",
+     "quantization": "unknown",
+     "in_per_m": 0.3,
+     "out_per_m": 1.2,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Fireworks",
+     "tag": "fireworks/ultrafast",
+     "quantization": "unknown",
+     "in_per_m": 0.375,
+     "out_per_m": 1.5,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "BaseTen",
+     "tag": "baseten/fast",
+     "quantization": "unknown",
+     "in_per_m": 0.5,
+     "out_per_m": 2.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Chutes",
+     "tag": "chutes/fp8",
+     "quantization": "fp8",
+     "in_per_m": 0.55,
+     "out_per_m": 1.4,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Morph",
+     "tag": "morph/fast",
+     "quantization": "fp8",
+     "in_per_m": 0.585,
+     "out_per_m": 2.365,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Inferact vLLM",
+     "tag": "inferact-vllm/fast",
+     "quantization": "unknown",
+     "in_per_m": 0.9,
+     "out_per_m": 3.65,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "DeepSeek V4.1 Flash 1214 is DeepSeek\u2019s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
+   "priority": "high",
+   "why": "New checkpoint of DeepSeek's on-ladder V4 Flash family (deepseek-v4-flash, deepseek-v4-flash-0731 already sealed), with tool calling and a usable Fireworks pin; cheap to buy.",
+   "first_seen": "2026-12-21",
+   "new": true
+  },
   {
    "model_id": "openai/gpt-6.3-astra",
    "name": "OpenAI: GPT-6.3 Astra",
@@ -58,7 +931,7 @@
    "priority": "high",
    "why": "New flagship checkpoint in OpenAI's Astra family (gpt-6-astra already sealed on the ladder), with tool calling and the lab's own endpoint pin.",
    "first_seen": "2026-12-14",
-   "new": true
+   "new": false
   },
   {
    "model_id": "google/gemini-nano-banana-3",
@@ -98,7 +971,7 @@
    "priority": "low",
    "why": "Image generation/editing model (Nano Banana line), not a text-reasoning release; prior Nano Banana versions were rated low for the same reason.",
    "first_seen": "2026-12-14",
-   "new": true
+   "new": false
   },
   {
    "model_id": "minimax/minimax-m4",
@@ -378,37 +1251,6 @@
    "description": "Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 35B total and 3B active parameters and a 524K context window. It is a step...",
    "priority": "medium",
    "why": "Compact 35B/3B-active checkpoint from Upstage, whose Solar Pro 4 is already sealed on the ladder, but this release has only one endpoint and needs the host benchmarked before trusting the pin.",
-   "first_seen": "2026-11-30",
-   "new": false
-  },
-  {
-   "model_id": "upstage/solar-pro-4-contributor",
-   "name": "Upstage: Solar Pro 4 Contributor",
-   "lab": "upstage",
-   "created": "2026-11-24",
-   "context_length": 524288,
-   "in_per_m": 0.09,
-   "out_per_m": 0.36,
-   "est_buy_usd": 0.53,
-   "tools": true,
-   "reasoning_param": true,
-   "pin": "Upstage",
-   "pin_reason": "cheapest non-4-bit endpoint; benchmark the host first",
-   "endpoints": [
-    {
-     "provider": "Upstage",
-     "tag": "upstage",
-     "quantization": "unknown",
-     "in_per_m": 0.09,
-     "out_per_m": 0.36,
-     "tools": true,
-     "status": 0
-    }
-   ],
-   "endpoint_error": null,
-   "description": "Solar Pro 4 Contributor is the same Solar Pro 4 model from Upstage, offered at a lower rate in exchange for allowing Upstage to use interaction data to improve its...",
-   "priority": "low",
-   "why": "The same Solar Pro 4 weights already sealed on the ladder, offered at a discount only in exchange for Upstage's use of interaction data; not a new checkpoint.",
    "first_seen": "2026-11-30",
    "new": false
   },
