@@ -1,16 +1,261 @@
 {
- "scanned_utc": "2026-12-21T09:07:58+00:00",
- "window_start_utc": "2026-12-12T09:07:57+00:00",
- "openrouter_balance_usd": 472.57,
- "n_catalogue": 449,
+ "scanned_utc": "2026-12-28T09:08:00+00:00",
+ "window_start_utc": "2026-12-19T09:07:58+00:00",
+ "openrouter_balance_usd": 208.55,
+ "n_catalogue": 464,
  "skipped": {
-  "known": 176,
-  "seen": 36,
-  "old": 100,
-  "variant": 128,
+  "known": 172,
+  "seen": 45,
+  "old": 101,
+  "variant": 141,
   "not_text": 0
  },
  "candidates": [
+  {
+   "model_id": "moonshotai/kimi-k3.2-flash",
+   "name": "MoonshotAI: Kimi K3.2 Flash",
+   "lab": "moonshotai",
+   "created": "2026-12-25",
+   "context_length": 1048576,
+   "in_per_m": 0.3,
+   "out_per_m": 1.2,
+   "est_buy_usd": 1.75,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Moonshot AI",
+   "pin_reason": "lab's own endpoint",
+   "endpoints": [
+    {
+     "provider": "Moonshot AI",
+     "tag": "moonshotai",
+     "quantization": "unknown",
+     "in_per_m": 0.3,
+     "out_per_m": 1.2,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "Kimi K3.2 Flash is a fast, cost-efficient multimodal reasoning model from Moonshot AI, and the first Flash tier in the Kimi family. It is suited for high-volume and latency-sensitive work...",
+   "priority": "high",
+   "why": "First Flash-tier checkpoint in the Kimi family (k2 through k3 already on the ladder), with tool calling and Moonshot AI's own endpoint pin.",
+   "first_seen": "2026-12-28",
+   "new": true
+  },
+  {
+   "model_id": "tencent/hy4.1-flash",
+   "name": "Tencent: Hy4.1 flash",
+   "lab": "tencent",
+   "created": "2026-12-24",
+   "context_length": 1048576,
+   "in_per_m": 0.035,
+   "out_per_m": 0.1405,
+   "est_buy_usd": 0.2,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Tencent",
+   "pin_reason": "cheapest non-4-bit endpoint; benchmark the host first",
+   "endpoints": [
+    {
+     "provider": "Tencent",
+     "tag": "tencent/fp8",
+     "quantization": "fp8",
+     "in_per_m": 0.035,
+     "out_per_m": 0.1405,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "DeepInfra",
+     "tag": "deepinfra/fp4",
+     "quantization": "fp4",
+     "in_per_m": 0.056,
+     "out_per_m": 0.2248,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Featherless",
+     "tag": "featherless/int4",
+     "quantization": "int4",
+     "in_per_m": 0.075,
+     "out_per_m": 0.225,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Chutes",
+     "tag": "chutes/int4",
+     "quantization": "int4",
+     "in_per_m": 0.6,
+     "out_per_m": 2.4,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "Hy4.1 flash is an open-weight multimodal reasoning model from Tencent, with 12B active parameters, roughly a quarter of the flagship [Hy4](https://openrouter.ai/tencent/hy4). It accepts text and image input, has a 1M-token...",
+   "priority": "high",
+   "why": "Successor to the already-placed Hy4-flash in Tencent's Hunyuan family (12B active params), open-weight with tool calling and a non-4-bit Tencent fp8 endpoint.",
+   "first_seen": "2026-12-28",
+   "new": true
+  },
+  {
+   "model_id": "anthropic/claude-opus-5.6",
+   "name": "Anthropic: Claude Opus 5.6",
+   "lab": "anthropic",
+   "created": "2026-12-21",
+   "context_length": 1000000,
+   "in_per_m": 4.0,
+   "out_per_m": 20.0,
+   "est_buy_usd": 23.7,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Anthropic",
+   "pin_reason": "lab's own endpoint",
+   "endpoints": [
+    {
+     "provider": "Google",
+     "tag": "google-vertex/global",
+     "quantization": "unknown",
+     "in_per_m": 4.0,
+     "out_per_m": 20.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Claude Platform on AWS",
+     "tag": "claude-on-aws",
+     "quantization": "unknown",
+     "in_per_m": 4.0,
+     "out_per_m": 20.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Azure",
+     "tag": "azure/global",
+     "quantization": "unknown",
+     "in_per_m": 4.0,
+     "out_per_m": 20.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Anthropic",
+     "tag": "anthropic",
+     "quantization": "unknown",
+     "in_per_m": 4.0,
+     "out_per_m": 20.0,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "Claude Opus 5.6 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5.5 at the same price. Anthropic reports a large jump in coding,...",
+   "priority": "high",
+   "why": "Anthropic flagship succeeding Opus 5.5 at the same price (opus-4 through opus-5 already on the ladder), with tool calling and a native Anthropic endpoint pin.",
+   "first_seen": "2026-12-28",
+   "new": true
+  },
+  {
+   "model_id": "anthropic/claude-sonnet-5.6",
+   "name": "Anthropic: Claude Sonnet 5.6",
+   "lab": "anthropic",
+   "created": "2026-12-21",
+   "context_length": 1000000,
+   "in_per_m": 2.0,
+   "out_per_m": 10.0,
+   "est_buy_usd": 11.85,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Anthropic",
+   "pin_reason": "lab's own endpoint",
+   "endpoints": [
+    {
+     "provider": "Google",
+     "tag": "google-vertex/global",
+     "quantization": "unknown",
+     "in_per_m": 2.0,
+     "out_per_m": 10.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Claude Platform on AWS",
+     "tag": "claude-on-aws",
+     "quantization": "unknown",
+     "in_per_m": 2.0,
+     "out_per_m": 10.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Azure",
+     "tag": "azure/global",
+     "quantization": "unknown",
+     "in_per_m": 2.0,
+     "out_per_m": 10.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Amazon Bedrock",
+     "tag": "amazon-bedrock",
+     "quantization": "unknown",
+     "in_per_m": 2.0,
+     "out_per_m": 10.0,
+     "tools": true,
+     "status": 0
+    },
+    {
+     "provider": "Anthropic",
+     "tag": "anthropic",
+     "quantization": "unknown",
+     "in_per_m": 2.0,
+     "out_per_m": 10.0,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "Claude Sonnet 5.6 is Anthropic's Sonnet-class model for high-volume coding, agentic, and everyday knowledge work, succeeding Claude Sonnet 5.5 at the same per-token price. Anthropic reports it is more intelligent...",
+   "priority": "high",
+   "why": "Anthropic's Sonnet-tier successor to Sonnet 5.5 at the same price (sonnet-4 through sonnet-5 already on the ladder), with tool calling and a native Anthropic endpoint pin.",
+   "first_seen": "2026-12-28",
+   "new": true
+  },
+  {
+   "model_id": "subquadratic/subq-savant-1.5",
+   "name": "Subquadratic: SubQ Savant 1.5",
+   "lab": "subquadratic",
+   "created": "2026-12-21",
+   "context_length": 4194304,
+   "in_per_m": 0.05,
+   "out_per_m": 0.25,
+   "est_buy_usd": 0.3,
+   "tools": true,
+   "reasoning_param": true,
+   "pin": "Subquadratic",
+   "pin_reason": "cheapest non-4-bit endpoint; benchmark the host first",
+   "endpoints": [
+    {
+     "provider": "Subquadratic",
+     "tag": "subquadratic",
+     "quantization": "unknown",
+     "in_per_m": 0.05,
+     "out_per_m": 0.25,
+     "tools": true,
+     "status": 0
+    }
+   ],
+   "endpoint_error": null,
+   "description": "SubQ Savant 1.5 is a long-context reasoning model from Subquadratic. It can trace dependencies across a codebase, answer questions about large document collections, and call tools over multiple steps to...",
+   "priority": "medium",
+   "why": "Unknown lab not yet on the ladder, releasing a 4M-context reasoning model with tool calling, but OpenRouter lists only its own endpoint with no known-good host to cross-check it against.",
+   "first_seen": "2026-12-28",
+   "new": true
+  },
   {
    "model_id": "prime-intellect/intellect-4",
    "name": "Prime Intellect: INTELLECT-4",
@@ -40,7 +285,7 @@
    "priority": "medium",
    "why": "New lab (Prime Intellect) not yet on the ladder; a 284B/13B-active agentic post-train of DeepSeek-V4-Flash-Base, but only one endpoint (PrimeIntellect mxfp8) with nothing to benchmark it against.",
    "first_seen": "2026-12-21",
-   "new": true
+   "new": false
   },
   {
    "model_id": "meta/muse-glimmer-1.5",
@@ -89,7 +334,7 @@
    "priority": "high",
    "why": "New checkpoint in Meta's on-ladder Muse family (muse-glimmer-30b already sealed), with tool calling and a usable non-4-bit Inworld pin.",
    "first_seen": "2026-12-21",
-   "new": true
+   "new": false
   },
   {
    "model_id": "google/gemini-helium",
@@ -156,7 +401,7 @@
    "priority": "high",
    "why": "New flagship-generation Gemini release from Google (a frontier lab already on the ladder), with tool calling, reasoning and the lab's own endpoint pin.",
    "first_seen": "2026-12-21",
-   "new": true
+   "new": false
   },
   {
    "model_id": "mistralai/mistral-5-flash",
@@ -187,7 +432,7 @@
    "priority": "high",
    "why": "First Mistral 5-generation release (Mistral AI is a frontier lab already on the ladder via older Mistral checkpoints), with tool calling and the lab's own endpoint pin.",
    "first_seen": "2026-12-21",
-   "new": true
+   "new": false
   },
   {
    "model_id": "mistralai/mistral-5-nano",
@@ -218,7 +463,7 @@
    "priority": "low",
    "why": "The nano/smallest-tier SKU of the same Mistral 5 launch as mistral-5-flash, priced and named for latency-sensitive use, likely too small to be informative near the floor.",
    "first_seen": "2026-12-21",
-   "new": true
+   "new": false
   },
   {
    "model_id": "nex-agi/nex-ic",
@@ -249,7 +494,7 @@
    "priority": "low",
    "why": "Single-purpose EDA/semiconductor model (circuit simulators, analog design) from an unlisted lab, not a general-reasoning release.",
    "first_seen": "2026-12-21",
-   "new": true
+   "new": false
   },
   {
    "model_id": "google/lyria-4",
@@ -280,7 +525,7 @@
    "priority": "low",
    "why": "Music generation model, not a text-reasoning release and has no tool calling.",
    "first_seen": "2026-12-21",
-   "new": true
+   "new": false
   },
   {
    "model_id": "juice/juice-1",
@@ -311,7 +556,7 @@
    "priority": "low",
    "why": "Single-purpose web/design-page generation model from an unlisted lab; no tool calling, not a general model.",
    "first_seen": "2026-12-21",
-   "new": true
+   "new": false
   },
   {
    "model_id": "deepseek/deepseek-v4.1-flash-1214",
@@ -882,7 +1127,7 @@
    "priority": "high",
    "why": "New checkpoint of DeepSeek's on-ladder V4 Flash family (deepseek-v4-flash, deepseek-v4-flash-0731 already sealed), with tool calling and a usable Fireworks pin; cheap to buy.",
    "first_seen": "2026-12-21",
-   "new": true
+   "new": false
   },
   {
    "model_id": "openai/gpt-6.3-astra",
